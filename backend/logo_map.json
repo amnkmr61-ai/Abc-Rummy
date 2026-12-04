@@ -1,0 +1,185 @@
+{
+ "logos": {
+  "101-z-2": "/logos/101-z.webp",
+  "567-slots": "/logos/567-slots.webp",
+  "567-slots-2": "/logos/567-slots.webp",
+  "777-game": "/logos/777-game.webp",
+  "789-jackpots": "/logos/789-jackpots.webp",
+  "abc-rummy-apk": "/logos/abc-rummy.webp",
+  "bet-213": "/logos/bet-213-slots.webp",
+  "bingo-101": "/logos/bingo-101.webp",
+  "boss-rummy": "/logos/boss-rummy.webp",
+  "club-inr": "/logos/club-inr.webp",
+  "dhan-game": "/logos/dhan-game.webp",
+  "diwa-777": "/logos/diwa-777.webp",
+  "ever-777": "/logos/ever-777.webp",
+  "game-rummy": "/logos/game-rummy.webp",
+  "gogo-rummy": "/logos/gogo-rummy.webp",
+  "gogo-rummy-apk": "/logos/gogo-rummy.webp",
+  "golds-rummy": "/logos/gold-rummy.webp",
+  "golds-rummy-list": "/logos/gold-rummy.webp",
+  "good-slots-app": "/logos/good-slots.webp",
+  "hii-rummy": "/logos/hii-rummy.webp",
+  "hii-rummy-apk": "/logos/hii-rummy.webp",
+  "ind-rummy": "/logos/ind-rummy.webp",
+  "inr-slots": "/logos/inr-slots.webp",
+  "ind-club": "/logos/ind-club.webp",
+  "ind-slots": "/logos/ind-slots.webp",
+  "inr-rummy": "/logos/inr-rummy.webp",
+  "jaiho-777-apk": "/logos/jaiho-777.webp",
+  "jaiho-91": "/logos/jaiho-91.webp",
+  "jaiho-play": "/logos/jaiho-play.webp",
+  "jaiho-slots-apk": "/logos/jaiho-slots.webp",
+  "jaiho-slots": "/logos/jaiho-slots.webp",
+  "jaiho-win": "/logos/jaiho-win.webp",
+  "jeet-spin": "/logos/jeet-spin.webp",
+  "joy-rummy-2": "/logos/joy-rummy.webp",
+  "love-rummy": "/logos/love-rummy.webp",
+  "maha-games": "/logos/maha-games.webp",
+  "maha-games-2": "/logos/maha-games.webp",
+  "max-rummy-apk": "/logos/max-rummy.webp",
+  "mbm-bet": "/logos/mbm-bet.webp",
+  "mdm-bet": "/logos/mdm-bet.webp",
+  "mkm-bet": "/logos/mkm-bet.webp",
+  "money-rummy": "/logos/money-rummy.webp",
+  "my-777": "/logos/my-777.webp",
+  "neta-vip": "/logos/neta-vip.webp",
+  "ok-rummy-app": "/logos/ok-rummy.webp",
+  "rumble-rummy-apk": "/logos/rumble-rummy.webp",
+  "rumble-rummy": "/logos/rumble-rummy.webp",
+  "rummy-77-apk": "/logos/rummy-77.webp",
+  "rummy-888": "/logos/rummy-888.webp",
+  "rummy-91": "/logos/rummy-91.webp",
+  "rummy-ludo": "/logos/rummy-ludo.webp",
+  "saga-slots": "/logos/saga-slots.webp",
+  "share-slots": "/logos/share-slots.webp",
+  "share-slots-2": "/logos/share-slots.webp",
+  "slots-spin": "/logos/slots-spin.webp",
+  "slots-spin-apk-2": "/logos/slots-spin.webp",
+  "slots-spin-2-2": "/logos/slots-spin.webp",
+  "spin-777": "/logos/spin-777.webp",
+  "spin-crush": "/logos/spin-crush.webp",
+  "spin-gold": "/logos/spin-gold.webp",
+  "spin-lucky": "/logos/spin-lucky.webp",
+  "spin-rummy": "/logos/spin-rummy.webp",
+  "spin-winner": "/logos/spin-winner.webp",
+  "teen-patti-master-apk": "/logos/teenpatti-master.webp",
+  "top-rummy": "/logos/top-rummy.webp",
+  "win-rummy-apk": "/logos/win-rummy.webp",
+  "yn-777-apk": "/logos/yn-777.webp",
+  "yono-777": "/logos/yono-777.webp",
+  "yono-arcade": "/logos/yono-arcade.webp",
+  "yono-games-app": "/logos/yono-games.webp",
+  "yono-games": "/logos/yono-games.webp",
+  "yono-rummy-apk": "/logos/yono-rummy.webp",
+  "yono-vip": "/logos/yono-vip.webp",
+  "yes-spin": "/logos/yes-spin.webp"
+ },
+ "new_apps": [
+  {
+   "slug": "en-365",
+   "name": "En 365",
+   "icon_url": "/logos/en-365.webp"
+  },
+  {
+   "slug": "game-3f",
+   "name": "Game 3f",
+   "icon_url": "/logos/game-3f.webp"
+  },
+  {
+   "slug": "goa-spin",
+   "name": "Goa Spin",
+   "icon_url": "/logos/goa-spin.webp"
+  },
+  {
+   "slug": "golds-bet",
+   "name": "Golds Bet",
+   "icon_url": "/logos/golds-bet.webp"
+  },
+  {
+   "slug": "ind-bingo",
+   "name": "Ind Bingo",
+   "icon_url": "/logos/ind-bingo.webp"
+  },
+  {
+   "slug": "jaiho-rummy",
+   "name": "Jaiho Rummy",
+   "icon_url": "/logos/jaiho-rummy.webp"
+  },
+  {
+   "slug": "jaiho-spin",
+   "name": "Jaiho Spin",
+   "icon_url": "/logos/jaiho-spin.webp"
+  },
+  {
+   "slug": "mqm-bet",
+   "name": "MQM Bet",
+   "icon_url": "/logos/mqm-bet.webp"
+  },
+  {
+   "slug": "more-yono-game",
+   "name": "More Yono Game",
+   "icon_url": "/logos/more-yono-game.webp"
+  },
+  {
+   "slug": "new-yono-app",
+   "name": "New Yono App",
+   "icon_url": "/logos/new-yono-app.webp"
+  },
+  {
+   "slug": "rani-slots",
+   "name": "Rani Slots",
+   "icon_url": "/logos/rani-slots.webp"
+  },
+  {
+   "slug": "rummy-51",
+   "name": "Rummy 51",
+   "icon_url": "/logos/rummy-51.webp"
+  },
+  {
+   "slug": "rummy-ares",
+   "name": "Rummy Ares",
+   "icon_url": "/logos/rummy-ares.webp"
+  },
+  {
+   "slug": "rummy-noble",
+   "name": "Rummy Noble",
+   "icon_url": "/logos/rummy-noble.webp"
+  },
+  {
+   "slug": "rummy-zip",
+   "name": "Rummy Zip",
+   "icon_url": "/logos/rummy-zip.webp"
+  },
+  {
+   "slug": "yn-rummy",
+   "name": "YN Rummy",
+   "icon_url": "/logos/yn-rummy.webp"
+  },
+  {
+   "slug": "yoyo-slots",
+   "name": "YoYo Slots",
+   "icon_url": "/logos/yoyo-slots.webp"
+  },
+  {
+   "slug": "yoho-slots",
+   "name": "Yoho Slots",
+   "icon_url": "/logos/yoho-slots.webp"
+  },
+  {
+   "slug": "yono-808-slots",
+   "name": "Yono 808 Slots",
+   "icon_url": "/logos/yono-808-slots.webp"
+  },
+  {
+   "slug": "yono-all-games",
+   "name": "Yono All Games",
+   "icon_url": "/logos/yono-all-games.webp"
+  },
+  {
+   "slug": "rummy-365",
+   "name": "rummy 365",
+   "icon_url": "/logos/rummy-365.webp"
+  }
+ ]
+}

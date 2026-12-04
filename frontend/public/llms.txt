@@ -1,0 +1,17 @@
+# ABC Rummy Games
+
+> ABC Rummy Games (abcrummygames.com) is an Android app directory for India listing Yono, Rummy, Slots and Teen Patti apps, with each app's APK download page, sign up bonus and minimum withdrawal details. For 18+ users only.
+
+## Key pages
+- [Home - All Yono Games & Rummy APK list](https://abcrummygames.com/): full list of all apps and new apps
+- [All Yono Games](https://abcrummygames.com/game/category/all-yono-games/): every Yono game in one list
+- [New Apps](https://abcrummygames.com/new-apps/): latest added apps
+- [All Yono Apps](https://abcrummygames.com/game/category/all-yono-games/all-yono-apps/): directory of all Yono apps
+- [All Yono Games List](https://abcrummygames.com/game/category/all-yono-games-list/): popular Yono games list
+- [New Yono Games](https://abcrummygames.com/game/category/new-yono-games/): newly added apps
+- [Yono Rummy APK](https://abcrummygames.com/game/category/yono-rummy-apk/): rummy apps list
+- App pages follow the pattern https://abcrummygames.com/game/<app-name>/ (example: https://abcrummygames.com/game/yono-rummy-apk/)
+- [Disclaimer](https://abcrummygames.com/disclaimer): the site does not own or run the listed apps
+
+## Sitemaps
+- https://abcrummygames.com/sitemap_index.xml

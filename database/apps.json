@@ -1,0 +1,2014 @@
+[{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77ca"
+	},
+	"name": "INR Slots",
+	"slug": "inr-slots",
+	"icon_url": "/logos/inr-slots.webp",
+	"bonus": "₹201",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 1,
+	"created_at": "2026-11-29T14:19:21.358285+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77cb"
+	},
+	"name": "IND Rummy",
+	"slug": "ind-rummy",
+	"icon_url": "/logos/ind-rummy.webp",
+	"bonus": "₹111",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 2,
+	"created_at": "2026-11-29T14:19:21.358333+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77cc"
+	},
+	"name": "INR Rummy",
+	"slug": "inr-rummy",
+	"icon_url": "/logos/inr-rummy.webp",
+	"bonus": "₹75",
+	"min_withdraw": "₹100",
+	"download_url": "https://inrrummysvip.vip/?code=8QUB5LERG6T&t=1794688920",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 3,
+	"created_at": "2026-11-29T14:19:21.358343+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77cd"
+	},
+	"name": "Club INR",
+	"slug": "club-inr",
+	"icon_url": "/logos/club-inr.webp",
+	"bonus": "₹175",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.clubinr.in/?code=9VC7LPA94FW&t=1794688893",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 4,
+	"created_at": "2026-11-29T14:19:21.358351+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77ce"
+	},
+	"name": "Yono Games",
+	"slug": "yono-games",
+	"icon_url": "/logos/yono-games.webp",
+	"bonus": "₹49",
+	"min_withdraw": "₹100",
+	"download_url": "https://youonogameearn.com/?code=6XD7S2GFZ84&t=1794688016",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -1000,
+	"created_at": "2026-11-29T14:19:21.358359+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77cf"
+	},
+	"name": "Spin Rummy",
+	"slug": "spin-rummy",
+	"icon_url": "/logos/spin-rummy.webp",
+	"bonus": "₹59",
+	"min_withdraw": "₹100",
+	"download_url": "https://spinrummy.co/?code=7K948VQD2CB&t=1794688868",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -984,
+	"created_at": "2026-11-29T14:19:21.358366+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d0"
+	},
+	"name": "567 Slots",
+	"slug": "567-slots-2",
+	"icon_url": "/logos/567-slots.webp",
+	"bonus": "₹59",
+	"min_withdraw": "₹100",
+	"download_url": "https://join567slots.com/?code=5HAS7MJRCKF&t=1794688844",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 7,
+	"created_at": "2026-11-29T14:19:21.358381+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d1"
+	},
+	"name": "Yono Rummy",
+	"slug": "yono-rummy-apk",
+	"icon_url": "/logos/yono-rummy.webp",
+	"bonus": "₹121",
+	"min_withdraw": "₹100",
+	"download_url": "https://yonorummy067.com/?code=TQJDF4DZ8GF&t=1794688099",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -999,
+	"created_at": "2026-11-29T14:19:21.358390+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d2"
+	},
+	"name": "Teen Patti Master",
+	"slug": "teen-patti-master-apk",
+	"icon_url": "/logos/teenpatti-master.webp",
+	"bonus": "₹175",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -985,
+	"created_at": "2026-11-29T14:19:21.358398+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d3"
+	},
+	"name": "Rush Gala",
+	"slug": "rush-gala",
+	"icon_url": "/logos/rush-gala.webp",
+	"bonus": "₹49",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 10,
+	"created_at": "2026-11-29T14:19:21.358405+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d4"
+	},
+	"name": "Jaiho Play",
+	"slug": "jaiho-play",
+	"icon_url": "/logos/jaiho-play.webp",
+	"bonus": "₹75",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -986,
+	"created_at": "2026-11-29T14:19:21.358412+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d5"
+	},
+	"name": "OK Rummy",
+	"slug": "ok-rummy-app",
+	"icon_url": "/logos/ok-rummy.webp",
+	"bonus": "₹51",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.okrummy50.com/?code=ZS89YKYZWZ4&t=1794688820",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -976,
+	"created_at": "2026-11-29T14:19:21.358418+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d6"
+	},
+	"name": "Win Rummy",
+	"slug": "win-rummy-apk",
+	"icon_url": "/logos/win-rummy.webp",
+	"bonus": "₹88",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -977,
+	"created_at": "2026-11-29T14:19:21.358426+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d7"
+	},
+	"name": "Spin Dost",
+	"slug": "spin-dost",
+	"icon_url": "/logos/spin-dost.webp",
+	"bonus": "₹225",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -990,
+	"created_at": "2026-11-29T14:19:21.358434+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d8"
+	},
+	"name": "IND Slots",
+	"slug": "ind-slots",
+	"icon_url": "/logos/ind-slots.webp",
+	"bonus": "₹121",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.indslotspromocode.com/?code=G75NM343L56&t=1794688541",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 15,
+	"created_at": "2026-11-29T14:19:21.358440+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77d9"
+	},
+	"name": "ABC Rummy",
+	"slug": "abc-rummy-apk",
+	"icon_url": "/logos/abc-rummy.webp",
+	"bonus": "₹199",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.abcrummy9.com/?code=75CZUX3DYG5&t=1794688241",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -978,
+	"created_at": "2026-11-29T14:19:21.358447+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77da"
+	},
+	"name": "Boss Rummy",
+	"slug": "boss-rummy",
+	"icon_url": "/logos/boss-rummy.webp",
+	"bonus": "₹251",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.bossrummyo.com/?code=9HFG4TUEQNC&t=1794688164",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 17,
+	"created_at": "2026-11-29T14:19:21.358454+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77db"
+	},
+	"name": "Bet 213",
+	"slug": "bet-213",
+	"icon_url": "/logos/bet-213-slots.webp",
+	"bonus": "₹149",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 18,
+	"created_at": "2026-11-29T14:19:21.358460+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77dc"
+	},
+	"name": "101 Z",
+	"slug": "101-z-2",
+	"icon_url": "/logos/101-z.webp",
+	"bonus": "₹99",
+	"min_withdraw": "₹100",
+	"download_url": "https://101zvip2.com/?code=M3X9UUTDQWD&t=1794688269",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 19,
+	"created_at": "2026-11-29T14:19:21.358467+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77dd"
+	},
+	"name": "Golds Rummy",
+	"slug": "golds-rummy-list",
+	"icon_url": "/logos/gold-rummy.webp",
+	"bonus": "₹199",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 20,
+	"created_at": "2026-11-29T14:19:21.358474+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77de"
+	},
+	"name": "Rumble Rummy",
+	"slug": "rumble-rummy",
+	"icon_url": "/logos/rumble-rummy.webp",
+	"bonus": "₹88",
+	"min_withdraw": "₹100",
+	"download_url": "https://rumblerummyyonoapp.net/?code=UC0AE5MJPNG&t=1794688566",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 21,
+	"created_at": "2026-11-29T14:19:21.358480+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77df"
+	},
+	"name": "Jaiho 91 Games",
+	"slug": "jaiho-91-games-2-2",
+	"icon_url": "/logos/jaiho-91-games-2-2.webp",
+	"bonus": "₹51",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 22,
+	"created_at": "2026-11-29T14:19:21.358487+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e0"
+	},
+	"name": "123 Rummy",
+	"slug": "123-rummy",
+	"icon_url": "/logos/123-rummy.webp",
+	"bonus": "₹299",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -991,
+	"created_at": "2026-11-29T14:19:21.358493+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e1"
+	},
+	"name": "Rummy Ludo",
+	"slug": "rummy-ludo",
+	"icon_url": "/logos/rummy-ludo.webp",
+	"bonus": "₹151",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.rummyludo1.com/?code=VK01ZMLK7TW&t=1794689018",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 24,
+	"created_at": "2026-11-29T14:19:21.358499+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e2"
+	},
+	"name": "Bingo 101",
+	"slug": "bingo-101",
+	"icon_url": "/logos/bingo-101.webp",
+	"bonus": "₹299",
+	"min_withdraw": "₹100",
+	"download_url": "https://bingo101aa.com/?code=3WF6CD2F98W&t=1794688342",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 25,
+	"created_at": "2026-11-29T14:19:21.358504+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e3"
+	},
+	"name": "Gogo Rummy",
+	"slug": "gogo-rummy-apk",
+	"icon_url": "/logos/gogo-rummy.webp",
+	"bonus": "₹225",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.playgogoclub.com/?code=8FWG7PAYE2F&t=1794688993",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 26,
+	"created_at": "2026-11-29T14:19:21.358511+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e4"
+	},
+	"name": "Gogo Rummy",
+	"slug": "gogo-rummy",
+	"icon_url": "/logos/gogo-rummy.webp",
+	"bonus": "₹101",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.playgogoclub.com/?code=8FWG7PAYE2F&t=1794688993",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 27,
+	"created_at": "2026-11-29T14:19:21.358519+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e5"
+	},
+	"name": "Rummy 91",
+	"slug": "rummy-91",
+	"icon_url": "/logos/rummy-91.webp",
+	"bonus": "₹201",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 28,
+	"created_at": "2026-11-29T14:19:21.358525+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e6"
+	},
+	"name": "Max Rummy",
+	"slug": "max-rummy-apk",
+	"icon_url": "/logos/max-rummy.webp",
+	"bonus": "₹151",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.maxrummy9.com/?code=QUM5U52XBAF&t=1794688055",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -992,
+	"created_at": "2026-11-29T14:19:21.358531+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e7"
+	},
+	"name": "Game Rummy",
+	"slug": "game-rummy",
+	"icon_url": "/logos/game-rummy.webp",
+	"bonus": "₹111",
+	"min_withdraw": "₹100",
+	"download_url": "https://gamerummyj.com/?code=Q6WHBBEP4V2&t=1794688519",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 30,
+	"created_at": "2026-11-29T14:19:21.358537+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e8"
+	},
+	"name": "Rummy 77",
+	"slug": "rummy-77-apk",
+	"icon_url": "/logos/rummy-77.webp",
+	"bonus": "₹75",
+	"min_withdraw": "₹100",
+	"download_url": "https://rummy77g.vip/?code=F3VJGQGJZGA&t=1794688493",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 31,
+	"created_at": "2026-11-29T14:19:21.358546+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77e9"
+	},
+	"name": "Hindi 777",
+	"slug": "hindi-777",
+	"icon_url": "/logos/hindi-777.webp",
+	"bonus": "₹175",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.hindi777agent4.com/?code=7LFUH3DA3N1&t=1794688292",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 32,
+	"created_at": "2026-11-29T14:19:21.358552+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77ea"
+	},
+	"name": "777 Game",
+	"slug": "777-game",
+	"icon_url": "/logos/777-game.webp",
+	"bonus": "₹59",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 33,
+	"created_at": "2026-11-29T14:19:21.358558+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77eb"
+	},
+	"name": "Hii Rummy",
+	"slug": "hii-rummy-apk",
+	"icon_url": "/logos/hii-rummy.webp",
+	"bonus": "₹49",
+	"min_withdraw": "₹100",
+	"download_url": "https://joinhirummy.net/?code=RX3M684BMN1&t=1794688363",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 34,
+	"created_at": "2026-11-29T14:19:21.358564+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77ec"
+	},
+	"name": "Rummy 888",
+	"slug": "rummy-888",
+	"icon_url": "/logos/rummy-888.webp",
+	"bonus": "₹121",
+	"min_withdraw": "₹100",
+	"download_url": "https://rummy888vip38.com/?code=7WT9V1J85ZP&t=1794688628",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 35,
+	"created_at": "2026-11-29T14:19:21.358570+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77ed"
+	},
+	"name": "Saga Slots",
+	"slug": "saga-slots",
+	"icon_url": "/logos/saga-slots.webp",
+	"bonus": "₹251",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.sagaslots45.com/?code=0QH7S1XYFTX&t=1794688942",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 36,
+	"created_at": "2026-11-29T14:19:21.358578+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77ee"
+	},
+	"name": "Slots Spin",
+	"slug": "slots-spin-2-2",
+	"icon_url": "/logos/slots-spin.webp",
+	"bonus": "₹149",
+	"min_withdraw": "₹100",
+	"download_url": "https://slotsspin.xyz/?code=XT2LHN2ARW3&t=1794688965",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 37,
+	"created_at": "2026-11-29T14:19:21.358585+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77ef"
+	},
+	"name": "Slots Spin",
+	"slug": "slots-spin-apk-2",
+	"icon_url": "/logos/slots-spin.webp",
+	"bonus": "₹99",
+	"min_withdraw": "₹100",
+	"download_url": "https://slotsspin.xyz/?code=XT2LHN2ARW3&t=1794688965",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 38,
+	"created_at": "2026-11-29T14:19:21.358592+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f0"
+	},
+	"name": "Slots Spin",
+	"slug": "slots-spin",
+	"icon_url": "/logos/slots-spin.webp",
+	"bonus": "₹51",
+	"min_withdraw": "₹100",
+	"download_url": "https://slotsspin.xyz/?code=XT2LHN2ARW3&t=1794688965",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -993,
+	"created_at": "2026-11-29T14:19:21.358598+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f1"
+	},
+	"name": "Jaiho777 VIP",
+	"slug": "jaiho777-vip",
+	"icon_url": "/logos/jaiho777-vip.webp",
+	"bonus": "₹199",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 40,
+	"created_at": "2026-11-29T14:19:21.358604+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f2"
+	},
+	"name": "Jaiho 777",
+	"slug": "jaiho-777-apk",
+	"icon_url": "/logos/jaiho-777.webp",
+	"bonus": "₹88",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 41,
+	"created_at": "2026-11-29T14:19:21.358610+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f3"
+	},
+	"name": "Money Rummy",
+	"slug": "money-rummy",
+	"icon_url": "/logos/money-rummy.webp",
+	"bonus": "₹88",
+	"min_withdraw": "₹100",
+	"download_url": "https://moneyrummyyy.com/?code=T1X2R7CC2MT&t=1794689037",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -994,
+	"created_at": "2026-11-29T14:19:21.358617+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f4"
+	},
+	"name": "Yes Spin",
+	"slug": "yes-spin",
+	"icon_url": "/logos/yes-spin.webp",
+	"bonus": "₹51",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 43,
+	"created_at": "2026-11-29T14:19:21.358623+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f5"
+	},
+	"name": "Good Slots",
+	"slug": "good-slots-app",
+	"icon_url": "/logos/good-slots.webp",
+	"bonus": "₹151",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 44,
+	"created_at": "2026-11-29T14:19:21.358629+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f6"
+	},
+	"name": "Golds Rummy",
+	"slug": "golds-rummy",
+	"icon_url": "/logos/gold-rummy.webp",
+	"bonus": "₹199",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -995,
+	"created_at": "2026-11-29T14:19:21.358635+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f7"
+	},
+	"name": "Slots Winner",
+	"slug": "slots-winner",
+	"icon_url": "/logos/slots-winner.webp",
+	"bonus": "₹299",
+	"min_withdraw": "₹100",
+	"download_url": "https://slotswinnerf.com/?code=PGVWNCBRK48&t=1794688077",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 46,
+	"created_at": "2026-11-29T14:19:21.358641+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f8"
+	},
+	"name": "VIP Rummy",
+	"slug": "vip-rummy",
+	"icon_url": "/logos/vip-rummy.webp",
+	"bonus": "₹99",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -979,
+	"created_at": "2026-11-29T14:19:21.358648+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77f9"
+	},
+	"name": "Jaiho 91",
+	"slug": "jaiho-91",
+	"icon_url": "/logos/jaiho-91.webp",
+	"bonus": "₹149",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -980,
+	"created_at": "2026-11-29T14:19:21.358654+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77fa"
+	},
+	"name": "789 Jackpots",
+	"slug": "789-jackpots",
+	"icon_url": "/logos/789-jackpots.webp",
+	"bonus": "₹225",
+	"min_withdraw": "₹100",
+	"download_url": "https://join789jackpots.cc/?code=XPZDNFEPQTC&t=1794688321",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 49,
+	"created_at": "2026-11-29T14:19:21.358780+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77fb"
+	},
+	"name": "Diwa Game",
+	"slug": "diwa-game-2",
+	"icon_url": "/logos/diwa-game-2.webp",
+	"bonus": "₹101",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 50,
+	"created_at": "2026-11-29T14:19:21.358788+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77fc"
+	},
+	"name": "Top Rummy",
+	"slug": "top-rummy",
+	"icon_url": "/logos/top-rummy.webp",
+	"bonus": "₹201",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 51,
+	"created_at": "2026-11-29T14:19:21.358796+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77fd"
+	},
+	"name": "My 777",
+	"slug": "my-777",
+	"icon_url": "/logos/my-777.webp",
+	"bonus": "₹111",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 52,
+	"created_at": "2026-11-29T14:19:21.358803+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77fe"
+	},
+	"name": "Yono Arcade",
+	"slug": "yono-arcade",
+	"icon_url": "/logos/yono-arcade.webp",
+	"bonus": "₹75",
+	"min_withdraw": "₹100",
+	"download_url": "https://yonoreferral9.com/?code=F55QP3NHE1Y&t=1794688383",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 53,
+	"created_at": "2026-11-29T14:19:21.358809+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb77ff"
+	},
+	"name": "Spin Winner",
+	"slug": "spin-winner",
+	"icon_url": "/logos/spin-winner.webp",
+	"bonus": "₹175",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 54,
+	"created_at": "2026-11-29T14:19:21.358817+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7800"
+	},
+	"name": "Spin Lucky",
+	"slug": "spin-lucky",
+	"icon_url": "/logos/spin-lucky.webp",
+	"bonus": "₹59",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 55,
+	"created_at": "2026-11-29T14:19:21.358823+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7801"
+	},
+	"name": "MKM Bet",
+	"slug": "mkm-bet",
+	"icon_url": "/logos/mkm-bet.webp",
+	"bonus": "₹49",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 56,
+	"created_at": "2026-11-29T14:19:21.358830+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7802"
+	},
+	"name": "MDM Bet",
+	"slug": "mdm-bet",
+	"icon_url": "/logos/mdm-bet.webp",
+	"bonus": "₹121",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 57,
+	"created_at": "2026-11-29T14:19:21.358838+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7803"
+	},
+	"name": "Yono 777",
+	"slug": "yono-777",
+	"icon_url": "/logos/yono-777.webp",
+	"bonus": "₹251",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 58,
+	"created_at": "2026-11-29T14:19:21.358844+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7804"
+	},
+	"name": "MBM Bet",
+	"slug": "mbm-bet",
+	"icon_url": "/logos/mbm-bet.webp",
+	"bonus": "₹149",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.mbmbet29.com/?code=UPHW96NCRXP&t=1794687985",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 59,
+	"created_at": "2026-11-29T14:19:21.358850+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7805"
+	},
+	"name": "Spin 101",
+	"slug": "spin-101-2",
+	"icon_url": "/logos/spin-101-2.webp",
+	"bonus": "₹99",
+	"min_withdraw": "₹100",
+	"download_url": "https://spin101-aa.vip/?code=P4CCWSGB76R&t=1794688143",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 60,
+	"created_at": "2026-11-29T14:19:21.358857+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7806"
+	},
+	"name": "Spin Crush",
+	"slug": "spin-crush",
+	"icon_url": "/logos/spin-crush.webp",
+	"bonus": "₹199",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 61,
+	"created_at": "2026-11-29T14:19:21.358865+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7807"
+	},
+	"name": "Spin Gold",
+	"slug": "spin-gold",
+	"icon_url": "/logos/spin-gold.webp",
+	"bonus": "₹88",
+	"min_withdraw": "₹100",
+	"download_url": "https://spingoldl.com/?code=HLTER63BEBQ&t=1794688409",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 62,
+	"created_at": "2026-11-29T14:19:21.358871+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7808"
+	},
+	"name": "Yono Games",
+	"slug": "yono-games-app",
+	"icon_url": "/logos/yono-games.webp",
+	"bonus": "₹51",
+	"min_withdraw": "₹100",
+	"download_url": "https://youonogameearn.com/?code=6XD7S2GFZ84&t=1794688016",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 63,
+	"created_at": "2026-11-29T14:19:21.358877+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7809"
+	},
+	"name": "Yono Slots",
+	"slug": "yono-slots-app",
+	"icon_url": "/logos/yono-slots-app.webp",
+	"bonus": "₹99",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.yonoslotsn.com/?code=PJBAD6CJBEP&t=1794688650",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -996,
+	"created_at": "2026-11-29T14:19:21.358883+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb780a"
+	},
+	"name": "Neta VIP",
+	"slug": "neta-vip",
+	"icon_url": "/logos/neta-vip.webp",
+	"bonus": "₹151",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 65,
+	"created_at": "2026-11-29T14:19:21.358889+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb780b"
+	},
+	"name": "567 Slots",
+	"slug": "567-slots",
+	"icon_url": "/logos/567-slots.webp",
+	"bonus": "₹251",
+	"min_withdraw": "₹100",
+	"download_url": "https://join567slots.com/?code=5HAS7MJRCKF&t=1794688844",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": -998,
+	"created_at": "2026-11-29T14:19:21.358896+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb780c"
+	},
+	"name": "YN 777",
+	"slug": "yn-777-apk",
+	"icon_url": "/logos/yn-777.webp",
+	"bonus": "₹299",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.y729.com/?code=4SWY9JZTZQJ&t=1794688746",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 67,
+	"created_at": "2026-11-29T14:19:21.358904+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb780d"
+	},
+	"name": "Jaiho Arcade",
+	"slug": "jaiho-arcade",
+	"icon_url": "/logos/jaiho-arcade.webp",
+	"bonus": "₹225",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 68,
+	"created_at": "2026-11-29T14:19:21.358911+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb780e"
+	},
+	"name": "Jaiho Slots",
+	"slug": "jaiho-slots",
+	"icon_url": "/logos/jaiho-slots.webp",
+	"bonus": "₹101",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 69,
+	"created_at": "2026-11-29T14:19:21.358917+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb780f"
+	},
+	"name": "IND Club",
+	"slug": "ind-club",
+	"icon_url": "/logos/ind-club.webp",
+	"bonus": "₹201",
+	"min_withdraw": "₹100",
+	"download_url": "https://indclubkkk.com/?code=34U454A27B5&t=1794688603",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 70,
+	"created_at": "2026-11-29T14:19:21.358923+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7810"
+	},
+	"name": "Jaiho Win",
+	"slug": "jaiho-win",
+	"icon_url": "/logos/jaiho-win.webp",
+	"bonus": "₹111",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 71,
+	"created_at": "2026-11-29T14:19:21.358930+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7811"
+	},
+	"name": "Hi Rummy",
+	"slug": "hi-rummy",
+	"icon_url": "/logos/hi-rummy.webp",
+	"bonus": "₹75",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 72,
+	"created_at": "2026-11-29T14:19:21.358935+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7812"
+	},
+	"name": "Maha Games",
+	"slug": "maha-games-2",
+	"icon_url": "/logos/maha-games.webp",
+	"bonus": "₹175",
+	"min_withdraw": "₹100",
+	"download_url": "https://mahagames-90.com/?code=J24FDY2SPJ6&t=1794688770",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 73,
+	"created_at": "2026-11-29T14:19:21.358941+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7813"
+	},
+	"name": "Share Slots",
+	"slug": "share-slots-2",
+	"icon_url": "/logos/share-slots.webp",
+	"bonus": "₹59",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 74,
+	"created_at": "2026-11-29T14:19:21.358947+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7814"
+	},
+	"name": "Love Rummy",
+	"slug": "love-rummy",
+	"icon_url": "/logos/love-rummy.webp",
+	"bonus": "₹49",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 75,
+	"created_at": "2026-11-29T14:19:21.358953+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7815"
+	},
+	"name": "Rumble Rummy",
+	"slug": "rumble-rummy-apk",
+	"icon_url": "/logos/rumble-rummy.webp",
+	"bonus": "₹121",
+	"min_withdraw": "₹100",
+	"download_url": "https://rumblerummyyonoapp.net/?code=UC0AE5MJPNG&t=1794688566",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 76,
+	"created_at": "2026-11-29T14:19:21.358959+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7816"
+	},
+	"name": "Ever 777",
+	"slug": "ever-777",
+	"icon_url": "/logos/ever-777.webp",
+	"bonus": "₹251",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 77,
+	"created_at": "2026-11-29T14:19:21.358969+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7817"
+	},
+	"name": "Diwa 777",
+	"slug": "diwa-777",
+	"icon_url": "/logos/diwa-777.webp",
+	"bonus": "₹149",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 78,
+	"created_at": "2026-11-29T14:19:21.358976+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7818"
+	},
+	"name": "Joy Rummy",
+	"slug": "joy-rummy-2",
+	"icon_url": "/logos/joy-rummy.webp",
+	"bonus": "₹99",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.joyrummyjet.com/?code=J5KT74KD2R1&t=1794688720",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 79,
+	"created_at": "2026-11-29T14:19:21.358981+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7819"
+	},
+	"name": "Diwa Slots",
+	"slug": "diwa-slots",
+	"icon_url": "/logos/diwa-slots.webp",
+	"bonus": "₹199",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 80,
+	"created_at": "2026-11-29T14:19:21.358987+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb781a"
+	},
+	"name": "Diwa VIP",
+	"slug": "diwa-vip-2",
+	"icon_url": "/logos/diwa-vip-2.webp",
+	"bonus": "₹88",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 81,
+	"created_at": "2026-11-29T14:19:21.359006+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb781b"
+	},
+	"name": "Diwa Win",
+	"slug": "diwa-win",
+	"icon_url": "/logos/diwa-win.webp",
+	"bonus": "₹51",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 82,
+	"created_at": "2026-11-29T14:19:21.359013+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb781c"
+	},
+	"name": "Maha Games",
+	"slug": "maha-games",
+	"icon_url": "/logos/maha-games.webp",
+	"bonus": "₹149",
+	"min_withdraw": "₹100",
+	"download_url": "https://mahagames-90.com/?code=J24FDY2SPJ6&t=1794688770",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -997,
+	"created_at": "2026-11-29T14:19:21.359020+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb781d"
+	},
+	"name": "Share Slots",
+	"slug": "share-slots",
+	"icon_url": "/logos/share-slots.webp",
+	"bonus": "₹151",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 84,
+	"created_at": "2026-11-29T14:19:21.359026+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb781e"
+	},
+	"name": "Spin 777",
+	"slug": "spin-777",
+	"icon_url": "/logos/spin-777.webp",
+	"bonus": "₹299",
+	"min_withdraw": "₹100",
+	"download_url": "https://spin777cc.com/?code=7V985HSK82G&t=1794687960",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": true,
+	"order": 85,
+	"created_at": "2026-11-29T14:19:21.359032+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb781f"
+	},
+	"name": "Hii Rummy",
+	"slug": "hii-rummy",
+	"icon_url": "/logos/hii-rummy.webp",
+	"bonus": "₹225",
+	"min_withdraw": "₹100",
+	"download_url": "https://joinhirummy.net/?code=RX3M684BMN1&t=1794688363",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 86,
+	"created_at": "2026-11-29T14:19:21.359038+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7820"
+	},
+	"name": "Dhan Game",
+	"slug": "dhan-game",
+	"icon_url": "/logos/dhan-game.webp",
+	"bonus": "₹101",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.dhanwinmember.com/?code=L2VP7J7LZLB&t=1794688674",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 87,
+	"created_at": "2026-11-29T14:19:21.359046+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7821"
+	},
+	"name": "Jaiho Slots",
+	"slug": "jaiho-slots-apk",
+	"icon_url": "/logos/jaiho-slots.webp",
+	"bonus": "₹201",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 88,
+	"created_at": "2026-11-29T14:19:21.359052+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7822"
+	},
+	"name": "Maha Yono Games",
+	"slug": "maha-yono-games",
+	"icon_url": "/logos/maha-yono-games.webp",
+	"bonus": "₹111",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 89,
+	"created_at": "2026-11-29T14:19:21.359059+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7823"
+	},
+	"name": "Yono VIP",
+	"slug": "yono-vip",
+	"icon_url": "/logos/yono-vip.webp",
+	"bonus": "₹251",
+	"min_withdraw": "₹100",
+	"download_url": "https://uonovipgame.com/?code=3CRDD2AY6MK&t=1794687928",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -981,
+	"created_at": "2026-11-29T14:19:21.359065+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7824"
+	},
+	"name": "Jeet Rummy",
+	"slug": "jeet-rummy",
+	"icon_url": "/logos/jeet-rummy.webp",
+	"bonus": "₹49",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": -983,
+	"created_at": "2026-11-29T14:19:21.359071+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7825"
+	},
+	"name": "Jeet Spin",
+	"slug": "jeet-spin",
+	"icon_url": "/logos/jeet-spin.webp",
+	"bonus": "₹34",
+	"min_withdraw": "₹100",
+	"download_url": "https://www.jeetspin18.com/?code=SYHB65BK34N&t=1794688796",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "Jeet Spin is an Android gaming application where users can explore Rummy, Teen Patti, Poker, Ludo, Slot, Card, and Wheel-based games. New users may receive a ₹34 signup bonus after completing registration and mobile verification.",
+	"is_new": true,
+	"order": -982,
+	"created_at": "2026-11-29T14:19:21.359077+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c34693a02c10346eb7826"
+	},
+	"name": "Spin 101",
+	"slug": "spin-101",
+	"icon_url": "/logos/spin-101.webp",
+	"bonus": "₹75",
+	"min_withdraw": "₹100",
+	"download_url": "https://spin101-aa.vip/?code=P4CCWSGB76R&t=1794688143",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"is_new": false,
+	"order": 93,
+	"created_at": "2026-11-29T14:19:21.359083+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dcff"
+	},
+	"name": "En 365",
+	"slug": "en-365",
+	"icon_url": "/logos/en-365.webp",
+	"bonus": "₹151",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -21,
+	"created_at": "2026-11-29T14:49:14.298957+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd00"
+	},
+	"name": "Game 3f",
+	"slug": "game-3f",
+	"icon_url": "/logos/game-3f.webp",
+	"bonus": "₹299",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -20,
+	"created_at": "2026-11-29T14:49:14.299642+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd01"
+	},
+	"name": "Goa Spin",
+	"slug": "goa-spin",
+	"icon_url": "/logos/goa-spin.webp",
+	"bonus": "₹225",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -19,
+	"created_at": "2026-11-29T14:49:14.300183+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd02"
+	},
+	"name": "Golds Bet",
+	"slug": "golds-bet",
+	"icon_url": "/logos/golds-bet.webp",
+	"bonus": "₹101",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -18,
+	"created_at": "2026-11-29T14:49:14.300708+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd03"
+	},
+	"name": "Ind Bingo",
+	"slug": "ind-bingo",
+	"icon_url": "/logos/ind-bingo.webp",
+	"bonus": "₹201",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -17,
+	"created_at": "2026-11-29T14:49:14.301208+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd04"
+	},
+	"name": "Jaiho Rummy",
+	"slug": "jaiho-rummy",
+	"icon_url": "/logos/jaiho-rummy.webp",
+	"bonus": "₹111",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -16,
+	"created_at": "2026-11-29T14:49:14.302127+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd05"
+	},
+	"name": "Jaiho Spin",
+	"slug": "jaiho-spin",
+	"icon_url": "/logos/jaiho-spin.webp",
+	"bonus": "₹75",
+	"min_withdraw": "₹100",
+	"download_url": "https://rummyzipl.com/?code=NSXGA6SK&t=1794688191",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -15,
+	"created_at": "2026-11-29T14:49:14.303074+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd06"
+	},
+	"name": "MQM Bet",
+	"slug": "mqm-bet",
+	"icon_url": "/logos/mqm-bet.webp",
+	"bonus": "₹175",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -14,
+	"created_at": "2026-11-29T14:49:14.303869+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd07"
+	},
+	"name": "More Yono Game",
+	"slug": "more-yono-game",
+	"icon_url": "/logos/more-yono-game.webp",
+	"bonus": "₹59",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -13,
+	"created_at": "2026-11-29T14:49:14.304557+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd08"
+	},
+	"name": "New Yono App",
+	"slug": "new-yono-app",
+	"icon_url": "/logos/new-yono-app.webp",
+	"bonus": "₹49",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -12,
+	"created_at": "2026-11-29T14:49:14.305380+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd09"
+	},
+	"name": "Rani Slots",
+	"slug": "rani-slots",
+	"icon_url": "/logos/rani-slots.webp",
+	"bonus": "₹121",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -11,
+	"created_at": "2026-11-29T14:49:14.306129+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd0a"
+	},
+	"name": "Rummy 51",
+	"slug": "rummy-51",
+	"icon_url": "/logos/rummy-51.webp",
+	"bonus": "₹251",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -10,
+	"created_at": "2026-11-29T14:49:14.307083+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd0b"
+	},
+	"name": "Rummy Ares",
+	"slug": "rummy-ares",
+	"icon_url": "/logos/rummy-ares.webp",
+	"bonus": "₹149",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -9,
+	"created_at": "2026-11-29T14:49:14.307661+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd0c"
+	},
+	"name": "Rummy Noble",
+	"slug": "rummy-noble",
+	"icon_url": "/logos/rummy-noble.webp",
+	"bonus": "₹99",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -8,
+	"created_at": "2026-11-29T14:49:14.308142+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd0d"
+	},
+	"name": "Rummy Zip",
+	"slug": "rummy-zip",
+	"icon_url": "/logos/rummy-zip.webp",
+	"bonus": "₹199",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -7,
+	"created_at": "2026-11-29T14:49:14.308620+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd0e"
+	},
+	"name": "YN Rummy",
+	"slug": "yn-rummy",
+	"icon_url": "/logos/yn-rummy.webp",
+	"bonus": "₹88",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -6,
+	"created_at": "2026-11-29T14:49:14.309104+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd0f"
+	},
+	"name": "YoYo Slots",
+	"slug": "yoyo-slots",
+	"icon_url": "/logos/yoyo-slots.webp",
+	"bonus": "₹51",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -5,
+	"created_at": "2026-11-29T14:49:14.309896+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd10"
+	},
+	"name": "Yoho Slots",
+	"slug": "yoho-slots",
+	"icon_url": "/logos/yoho-slots.webp",
+	"bonus": "₹151",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -4,
+	"created_at": "2026-11-29T14:49:14.310916+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd11"
+	},
+	"name": "Yono 808 Slots",
+	"slug": "yono-808-slots",
+	"icon_url": "/logos/yono-808-slots.webp",
+	"bonus": "₹299",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -3,
+	"created_at": "2026-11-29T14:49:14.311457+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd12"
+	},
+	"name": "Yono All Games",
+	"slug": "yono-all-games",
+	"icon_url": "/logos/yono-all-games.webp",
+	"bonus": "₹225",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -2,
+	"created_at": "2026-11-29T14:49:14.311978+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3b6a2080c8871722dd13"
+	},
+	"name": "rummy 365",
+	"slug": "rummy-365",
+	"icon_url": "/logos/rummy-365.webp",
+	"bonus": "₹101",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -1,
+	"created_at": "2026-11-29T14:49:14.312475+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3ea22e8502ce86822f2a"
+	},
+	"name": "Teen Patti Gold",
+	"slug": "teen-patti-gold",
+	"icon_url": "/logos/teen-patti-gold.webp",
+	"bonus": "₹101",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -989,
+	"created_at": "2026-11-29T15:02:58.302831+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3ea22e8502ce86822f2b"
+	},
+	"name": "Yono Rummy Store",
+	"slug": "yono-rummy-store",
+	"icon_url": "/logos/yono-rummy-store.webp",
+	"bonus": "₹201",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -988,
+	"created_at": "2026-11-29T15:02:58.303466+00:00"
+},
+{
+	"_id": {
+		"$oid": "6b0c3ea22e8502ce86822f2c"
+	},
+	"name": "Yono Rummy Games",
+	"slug": "yono-rummy-games",
+	"icon_url": "/logos/yono-rummy-games.webp",
+	"bonus": "₹111",
+	"min_withdraw": "₹100",
+	"download_url": "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738",
+	"rating": "4.5",
+	"size": "50 MB",
+	"description": "",
+	"categories": [],
+	"is_new": true,
+	"order": -987,
+	"created_at": "2026-11-29T15:02:58.303966+00:00"
+}]
+
