@@ -24,8 +24,14 @@ export default function CategoryPage() {
   const slug = (params["*"] || "").replace(/\/+$/, "");
   const base = CATEGORIES.find((c) => c.slug === slug);
   const extra = CATEGORY_CONTENT[slug];
-  const cat = base && { ...base, title: extra?.title || base.title, desc: extra?.desc || base.desc };
-  const faqList = extra?.faqs || (base ? faqs(base.h1) : []);
+  const cat = useMemo(
+    () => (base ? { ...base, title: extra?.title || base.title, desc: extra?.desc || base.desc } : undefined),
+    [base, extra]
+  );
+  const faqList = useMemo(
+    () => extra?.faqs || (base ? faqs(base.h1) : []),
+    [base, extra]
+  );
   const [apps, setApps] = useState(() => cachedApps());
 
   useEffect(() => {
