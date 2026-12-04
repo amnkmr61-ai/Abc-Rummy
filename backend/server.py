@@ -361,6 +361,12 @@ async def mongo_error_handler(_: Request, exc: PyMongoError):
     return JSONResponse(status_code=500, content={"detail": "Database operation failed"})
 
 
+@app.exception_handler(Exception)
+async def unhandled_exception_handler(_: Request, exc: Exception):
+    logger.error("Unhandled server error: %s", exc)
+    return JSONResponse(status_code=500, content={"detail": "Internal server error"})
+
+
 @api.get("/")
 async def root():
     return {"message": "ABC Rummy Games API"}
@@ -694,14 +700,6 @@ async def reset_admin_site_content(content_key: str, _: dict = Depends(get_curre
 app.include_router(api)
 
 _cors_origins = [o.strip().rstrip("/") for o in os.environ.get('CORS_ORIGINS', '*').split(',') if o.strip()]
-app.add_middleware(
-    CORSMiddleware,
-    allow_credentials=True,
-    allow_origins=_cors_origins,
-    allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    allow_headers=["Content-Type", "Authorization", "Accept"],
-    expose_headers=["X-Order-Version"],
-)
 
 
 @app.middleware("http")
@@ -723,6 +721,17 @@ async def add_security_headers(request: Request, call_next):
     if request.url.path.startswith("/api/admin") or request.url.path.startswith("/api/auth"):
         response.headers["Cache-Control"] = "no-store"
     return response
+
+
+# Register CORSMiddleware last so it is outermost and applies headers to all responses (including 4xx/5xx)
+app.add_middleware(
+    CORSMiddleware,
+    allow_credentials=True,
+    allow_origins=_cors_origins,
+    allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization", "Accept"],
+    expose_headers=["X-Order-Version"],
+)
 
 @app.on_event("startup")
 async def startup():
