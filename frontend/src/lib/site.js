@@ -1,8 +1,18 @@
 import axios from "axios";
 
-export const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
+const resolveBackendUrl = () => {
+  const configured = (process.env.REACT_APP_BACKEND_URL || "").trim().replace(/\/+$/, "");
+  if (configured) return configured;
+  if (typeof window !== "undefined" && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
+    return "http://localhost:8000";
+  }
+  return "";
+};
+
+const BACKEND_URL = resolveBackendUrl();
+export const API = `${BACKEND_URL}/api`;
 export const IS_TOUCH = typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches;
-export const http = axios.create({ baseURL: API, withCredentials: true, timeout: 15000 });
+export const http = axios.create({ baseURL: API, withCredentials: true, timeout: 45000 });
 
 export const SITE = {
   name: "ABC Rummy Games",

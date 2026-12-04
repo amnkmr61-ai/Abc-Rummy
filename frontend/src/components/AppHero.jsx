@@ -9,8 +9,10 @@ const Stat = ({ top, label, id }) => (
   </div>
 );
 
+const safeUrl = (u) => (typeof u === "string" && /^https?:\/\//i.test(u.trim()) ? u.trim() : SITE.telegram);
+
 export const AppHero = ({ app }) => {
-  const dl = app.download_url || SITE.telegram;
+  const dl = safeUrl(app?.download_url);
   return (
     <section className="bg-white p-3 pb-5 shadow-[0_0_10px_rgba(0,0,0,.1)]" data-testid="app-hero" style={{ fontFamily: "Arial, Helvetica, sans-serif" }}>
       <h1 className="box-3d seo-head mt-1 text-center text-[16px] min-[400px]:text-[18px] sm:text-[22px] font-bold leading-[1.45] text-black" data-testid="app-seo-headline">{appHeadline(app)}</h1>

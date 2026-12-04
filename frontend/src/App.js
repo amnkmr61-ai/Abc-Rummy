@@ -55,7 +55,7 @@ function App() {
     <div className="ambient grain min-h-screen">
       <BrowserRouter>
         <ScrollTop />
-        <div className="mx-auto max-w-[560px] min-h-screen bg-white pb-20 shadow-[0_0_80px_rgba(56,189,248,.15)]">
+        <div className="mx-auto max-w-[560px] min-h-screen bg-white pb-24 shadow-[0_0_80px_rgba(56,189,248,.15)]">
           <Header />
           <ErrorBoundary>
             <Routes>

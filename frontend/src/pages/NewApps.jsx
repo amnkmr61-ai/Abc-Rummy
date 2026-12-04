@@ -58,7 +58,7 @@ const Points = () => (
 );
 
 export default function NewApps() {
-  const { apps, loading } = useApps();
+  const { apps, loading, error, retry } = useApps();
   const list = useMemo(() => pickNewApps(apps), [apps]);
   const schema = useMemo(() => [
     { "@context": "https://schema.org", "@type": "CollectionPage", name: TITLE, description: DESC, url: `${SITE}${NEW_APPS_PATH}`,
@@ -81,7 +81,7 @@ export default function NewApps() {
       <Points />
       <section className="mt-2.5" data-testid="new-apps-list-section">
         <h2 className="px-3 pb-1 text-[16px] md:text-[18px] font-extrabold text-[#2a0a5e]">Latest New Apps List ({list.length})</h2>
-        <AppRows apps={list} loading={loading} prefix="new" />
+        <AppRows apps={list} loading={loading} error={error} onRetry={retry} prefix="new" />
       </section>
       <section className="bg-white px-3 py-3 text-[14px] leading-relaxed text-slate-700" data-testid="new-apps-all-yono-text">
         <h2 className="text-[16px] md:text-[18px] font-extrabold text-[#2a0a5e]">All Yono Games APK List</h2>
