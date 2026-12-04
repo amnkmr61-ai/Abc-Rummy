@@ -11,6 +11,7 @@ import Admin from "./pages/Admin";
 import AppDetail from "./pages/AppDetail";
 import CategoryPage from "./pages/CategoryPage";
 import NewApps from "./pages/NewApps";
+import NotFound from "./pages/NotFound";
 import { StickyDownload } from "./components/StickyDownload";
 
 const ScrollTop = () => {
@@ -64,7 +65,7 @@ function App() {
               <Route path="/admin" element={<Admin />} />
               <Route path="/game/category/*" element={<CategoryPage />} />
               <Route path="/game/:slug" element={<AppDetail />} />
-              <Route path="*" element={<Home />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
           </ErrorBoundary>
           <Footer />

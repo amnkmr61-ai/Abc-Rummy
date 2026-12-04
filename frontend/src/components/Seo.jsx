@@ -35,7 +35,7 @@ const removeCustomJsonLd = () => {
   document.querySelectorAll('script[type="application/ld+json"][data-seo-custom="1"]').forEach((el) => el.remove());
 };
 
-export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, type = "website" }) => {
+export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, type = "website", robots }) => {
   useEffect(() => {
     let active = true;
     const normPath = normalizeSeoRoute(path);
@@ -53,7 +53,7 @@ export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, 
       const finalOgImage = custom?.og_image || DEFAULT_OG_IMAGE;
       const finalTwTitle = custom?.twitter_title || finalTitle;
       const finalTwDesc = custom?.twitter_description || finalDesc;
-      const finalRobots = isAdmin ? "noindex, nofollow" : (custom?.robots || DEFAULT_ROBOTS);
+      const finalRobots = isAdmin ? "noindex, nofollow" : (robots || custom?.robots || DEFAULT_ROBOTS);
 
       document.title = finalTitle;
       setMeta('meta[name="description"]', "content", finalDesc, { tag: "meta", attrs: { name: "description" } });
@@ -110,6 +110,6 @@ export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, 
       active = false;
       removeCustomJsonLd();
     };
-  }, [title, description, path, keywords, type]);
+  }, [title, description, path, keywords, type, robots]);
   return null;
 };

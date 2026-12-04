@@ -22,14 +22,15 @@ from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, field_valida
 from pymongo import ReturnDocument, UpdateOne
 from pymongo.errors import DuplicateKeyError, OperationFailure, PyMongoError, ServerSelectionTimeoutError
 from starlette.middleware.cors import CORSMiddleware
+from db_config import build_mongo_uri, get_required_env
 from seed_data import seed_docs
 
 client = AsyncIOMotorClient(
-    os.environ['MONGO_URL'],
+    build_mongo_uri(),
     serverSelectionTimeoutMS=5000,
     connectTimeoutMS=5000,
 )
-db = client[os.environ['DB_NAME']]
+db = client[get_required_env("DB_NAME")]
 JWT_ALGORITHM = "HS256"
 logger = logging.getLogger(__name__)
 logging.basicConfig(level=logging.INFO)
@@ -692,7 +693,7 @@ async def reset_admin_site_content(content_key: str, _: dict = Depends(get_curre
 
 app.include_router(api)
 
-_cors_origins = [o.strip() for o in os.environ.get('CORS_ORIGINS', '*').split(',') if o.strip()]
+_cors_origins = [o.strip().rstrip("/") for o in os.environ.get('CORS_ORIGINS', '*').split(',') if o.strip()]
 app.add_middleware(
     CORSMiddleware,
     allow_credentials=True,
@@ -705,6 +706,15 @@ app.add_middleware(
 
 @app.middleware("http")
 async def add_security_headers(request: Request, call_next):
+    # CSRF defense-in-depth for cross-site cookie-authenticated mutations
+    if (
+        request.method in ("POST", "PUT", "DELETE", "PATCH")
+        and ("access_token" in request.cookies or "refresh_token" in request.cookies)
+        and _cors_origins != ["*"]
+    ):
+        origin = request.headers.get("origin", "").strip().rstrip("/")
+        if origin and origin not in _cors_origins:
+            return JSONResponse(status_code=403, content={"detail": "Cross-site request blocked"})
     response = await call_next(request)
     response.headers.setdefault("X-Content-Type-Options", "nosniff")
     response.headers.setdefault("X-Frame-Options", "DENY")
@@ -723,9 +733,11 @@ async def startup():
     await db.seo_pages.create_index("route", unique=True)
     await db.seo_pages.create_index("page_type")
     await db.site_content.create_index("content_key", unique=True)
-    email = os.environ["ADMIN_EMAIL"].lower()
+    get_required_env("JWT_SECRET")
+    email = get_required_env("ADMIN_EMAIL").lower()
+    admin_password = get_required_env("ADMIN_PASSWORD")
     if not await db.users.find_one({"email": email}):
-        await db.users.insert_one({"email": email, "password_hash": hash_password(os.environ["ADMIN_PASSWORD"]),
+        await db.users.insert_one({"email": email, "password_hash": hash_password(admin_password),
                                    "name": "Admin", "role": "admin", "created_at": datetime.now(timezone.utc).isoformat()})
     if await db.apps.count_documents({}) == 0:
         await db.apps.insert_many([AppDoc(**d).to_mongo() for d in seed_docs()])
