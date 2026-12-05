@@ -3,8 +3,18 @@ import { motion } from "framer-motion";
 import { TriangleAlert, LayoutGrid, ChevronRight, ArrowRight, Home, Users, Mail, ShieldAlert, Lock, FileText, ShieldCheck } from "lucide-react";
 import { toast } from "sonner";
 import { SITE, SEO_TAGS, IS_TOUCH } from "../lib/site";
-import { CATEGORIES } from "../lib/categories";
 import { Logo } from "./Logo";
+
+const BROWSE_CATEGORIES = [
+  { slug: "all-yono-games", label: "All Yono Games", path: "/all-yono-games/" },
+  { slug: "yono-games", label: "Yono Games", path: "/yono-games/" },
+  { slug: "apps", label: "All Yono Apps", path: "/apps/" },
+  { slug: "new-yono-games", label: "New Yono Games", path: "/new-yono-games/" },
+  { slug: "all-yono-games-list", label: "All Yono Games List", path: "/game/category/all-yono-games-list/" },
+  { slug: "yono-rummy-apk", label: "Yono Rummy APK", path: "/game/category/yono-rummy-apk/" },
+  { slug: "yono-rummy-app", label: "Yono Rummy App", path: "/game/category/yono-rummy-app/" },
+  { slug: "yono-rummy-game", label: "Yono Rummy Game", path: "/game/category/yono-rummy-game/" },
+];
 
 const share = async () => {
   const data = { title: document.title, text: `${document.title}\n\n${SITE.domain}`, url: window.location.href };
@@ -59,10 +69,10 @@ export const Footer = () => (
         <span className="ml-1 h-px flex-1 bg-gradient-to-r from-[var(--gold)]/60 to-transparent" />
       </p>
       <div className="grid grid-cols-2 gap-1.5 min-[400px]:gap-2">
-        {CATEGORIES.map((c) => (
+        {BROWSE_CATEGORIES.map((c) => (
           <Link key={c.slug} to={c.path} data-testid={`category-link-${c.slug.replace("/", "-")}`}
             className="group flex items-center justify-between gap-1 rounded-lg border border-[var(--gold)]/35 bg-white/[0.06] pl-2.5 pr-1.5 min-[400px]:px-3 h-9 text-[11.5px] min-[400px]:text-[12px] sm:text-[13px] font-bold text-amber-100 hover:bg-[var(--gold)] hover:text-[#0b1a33] transition-colors duration-200">
-            <span className="truncate">{c.h1}</span><ChevronRight size={14} className="shrink-0 opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 transition-transform" />
+            <span className="truncate">{c.label}</span><ChevronRight size={14} className="shrink-0 opacity-60 group-hover:opacity-100 group-hover:translate-x-0.5 transition-transform" />
           </Link>
         ))}
       </div>
