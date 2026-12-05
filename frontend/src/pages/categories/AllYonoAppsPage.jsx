@@ -128,6 +128,7 @@ const GAME_LIST = [
 const PER_PAGE = 18;
 const STEP = 20;
 const norm = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const isHttpUrl = (u) => typeof u === "string" && /^https?:\/\//i.test(u.trim());
 
 function FallbackImg({ src, fallbackSrc, alt, className, fallbackClass, size }) {
   const [stage, setStage] = useState(0);
@@ -321,8 +322,12 @@ export default function AllYonoAppsPage() {
               {filteredGames.slice(0, shown).map((g) => {
                 const slugKey = g.link.replace(/^\/|\/$/g, "");
                 const dbMatch = dbByNorm.get(norm(slugKey)) || dbByNorm.get(norm(g.name));
-                const target = dbMatch ? `/game/${dbMatch.slug}/` : `/game/${slugKey}/`;
+                const directDownload = isHttpUrl(dbMatch?.download_url) ? dbMatch.download_url.trim() : null;
+                const fallbackTarget = dbMatch ? `/game/${dbMatch.slug}/` : `/game/${slugKey}/`;
                 const hasPlayers = /\d/.test(g.players);
+                const dlIcon = (
+                  <svg viewBox="0 0 24 24"><path d="M12 3v12M7 11l5 5 5-5M4 20h16" /></svg>
+                );
                 return (
                   <article key={g.name + g.link} className="row">
                     <FallbackImg src={g.logo} fallbackSrc={dbMatch?.icon_url} alt={`${g.name} logo`} className="ic" fallbackClass="ic" size={58} />
@@ -334,9 +339,21 @@ export default function AllYonoAppsPage() {
                         {hasPlayers ? <span><b>{g.players}</b> players</span> : <span>Players not listed</span>}
                       </div>
                     </div>
-                    <Link className="dl" to={target} aria-label={`Download ${g.name}`}>
-                      <svg viewBox="0 0 24 24"><path d="M12 3v12M7 11l5 5 5-5M4 20h16" /></svg>Download
-                    </Link>
+                    {directDownload ? (
+                      <a
+                        className="dl"
+                        href={directDownload}
+                        target="_blank"
+                        rel="noopener noreferrer nofollow"
+                        aria-label={`Download ${g.name}`}
+                      >
+                        {dlIcon}Download
+                      </a>
+                    ) : (
+                      <Link className="dl" to={fallbackTarget} aria-label={`Download ${g.name}`}>
+                        {dlIcon}Download
+                      </Link>
+                    )}
                   </article>
                 );
               })}

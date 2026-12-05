@@ -3,11 +3,13 @@ import { useLocation } from "react-router-dom";
 import { Download, X } from "lucide-react";
 
 const DEFAULT_LINK = "https://goldrummy10.com/?code=BDMPQPE8BRH&t=1794630738";
+const HIDE_ON_PATHS = new Set(["/apps", "/all-yono-games", "/yono-games", "/new-yono-games"]);
 
 export const StickyDownload = () => {
   const { pathname } = useLocation();
   const [closed, setClosed] = useState(false);
-  if (closed || pathname.startsWith("/admin")) return null;
+  const normPath = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
+  if (closed || pathname.startsWith("/admin") || HIDE_ON_PATHS.has(normPath)) return null;
   const close = () => setClosed(true);
   const href = DEFAULT_LINK;
   return (
