@@ -1,0 +1,115 @@
+/* ALL YONO GAMES - CATEGORY PAGE (list layout) */
+#ygList,#ygList *{box-sizing:border-box!important}
+#ygList{width:100%;max-width:1180px;margin:0 auto;padding:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;color:#243238;line-height:1.7;
+ --ink:#10303a;--teal:#0f6b73;--teal-soft:#e3f1f2;--saffron:#e8a21a;--saffron-soft:#fff4da;--line:#d6e0e3;--bg:#f3f7f8;--muted:#5d7178}
+#ygList a{text-decoration:none!important}
+#ygList h1,#ygList h2,#ygList h3{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;text-align:left!important;color:var(--ink)!important;font-weight:700!important;line-height:1.3!important}
+#ygList h1{font-size:30px!important;margin:0 0 10px!important}
+#ygList h2{font-size:22px!important;margin:26px 0 10px!important}
+#ygList h3{font-size:15px!important;margin:0 0 2px!important}
+#ygList p{font-size:15px!important;margin:0 0 12px!important;text-align:left!important}
+
+/* HERO */
+#ygList .yg-hero{background:var(--ink);color:#fff;border-radius:14px;padding:26px 24px;margin:0 0 16px}
+#ygList .yg-hero h1{color:#fff!important}
+#ygList .yg-hero p{color:#cfe0e3!important;max-width:760px}
+#ygList .yg-hero a.yg-inline{color:var(--saffron)!important;font-weight:700}
+#ygList .yg-facts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+#ygList .yg-fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:9px 14px;min-width:120px}
+#ygList .yg-fact b{display:block;font-size:20px;color:#fff}
+#ygList .yg-fact span{font-size:12px;color:#b5ccd0}
+
+/* QUICK LINKS */
+#ygList .yg-quick{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+#ygList .yg-quick a{border:1px solid rgba(255,255,255,.3);color:#fff!important;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+#ygList .yg-quick a:hover{background:var(--saffron);border-color:var(--saffron);color:var(--ink)!important}
+
+/* TOOLBAR */
+#ygList .yg-toolbar{position:sticky;top:0;z-index:5;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 12px}
+#ygList .yg-tools{display:flex;gap:10px;flex-wrap:wrap}
+#ygList .yg-search,#ygList .yg-sort{height:42px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:0 12px;font-size:14px;color:var(--ink);font-family:inherit}
+#ygList .yg-search{flex:1 1 220px;min-width:0}
+#ygList .yg-sort{flex:0 0 auto}
+#ygList .yg-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
+#ygList .yg-tab{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+#ygList .yg-tab i{font-style:normal;color:var(--muted);margin-left:5px;font-weight:500}
+#ygList .yg-tab.on{background:var(--teal);border-color:var(--teal);color:#fff}
+#ygList .yg-tab.on i{color:#d6eef0}
+#ygList .yg-count{font-size:13px;color:var(--muted);margin:10px 2px 0}
+
+/* LIST ROWS */
+#ygList .yg-list{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+#ygList .yg-row{display:grid;grid-template-columns:52px minmax(0,1fr) 128px;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:9px;padding:7px 12px;margin:0}
+#ygList .yg-row:hover{border-color:var(--teal);background:#fbfefe}
+#ygList .yg-logo-link{display:block;width:52px;height:52px;border-radius:10px;background:var(--teal-soft);overflow:hidden}
+#ygList .yg-logo{display:block;width:52px;height:52px;object-fit:cover;border-radius:10px;border:0;margin:0;padding:0}
+#ygList .yg-logo-fallback{display:grid;place-items:center;width:52px;height:52px;border-radius:10px;background:var(--teal-soft);color:var(--ink);font-weight:700;font-size:20px}
+#ygList .yg-name a{color:var(--ink)!important}
+#ygList .yg-name a:hover{color:var(--teal)!important}
+#ygList .yg-tag{display:inline-block;font-size:11px;line-height:1.5;font-weight:600;color:var(--teal);background:var(--teal-soft);border-radius:6px;padding:1px 8px}
+#ygList .yg-meta{display:flex;flex-wrap:wrap;align-items:center;gap:3px 12px;margin:3px 0 0}
+#ygList .yg-stat{font-size:12px;color:var(--muted);line-height:1.5}
+#ygList .yg-stat b{display:inline;font-size:12px;font-weight:700;color:var(--ink);margin-left:3px}
+#ygList .yg-stat b.bonus{color:#9a6200}
+#ygList .yg-btn{display:flex;align-items:center;justify-content:center;height:34px;border-radius:7px;background:var(--saffron);color:var(--ink)!important;font-size:13px;font-weight:700;border:1px solid #c98b0e}
+#ygList .yg-btn:hover{background:#f3b53a}
+#ygList .yg-empty{background:#fff;border:1px dashed var(--line);border-radius:10px;padding:22px;text-align:center;color:var(--muted)}
+
+/* TELEGRAM */
+#ygList .yg-tg{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--teal-soft);border:1px solid #a9d0d3;border-radius:12px;padding:14px 16px;margin:18px 0}
+#ygList .yg-tg strong{display:block;color:var(--ink);font-size:16px}
+#ygList .yg-tg small{color:var(--muted);font-size:12px}
+#ygList .yg-tg span.b{background:var(--teal);color:#fff;border-radius:8px;padding:9px 16px;font-size:13px;font-weight:700;white-space:nowrap}
+
+/* CONTENT */
+#ygList .yg-content{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin:16px 0 0}
+#ygList .yg-content h2:first-child{margin-top:0!important}
+#ygList .yg-content a{color:var(--teal)!important;font-weight:700}
+#ygList .yg-tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;margin:12px 0}
+#ygList table{width:100%;border-collapse:collapse;margin:0;background:#fff}
+#ygList th{background:var(--ink);color:#fff;font-size:13px;padding:10px;text-align:left;border:0}
+#ygList td{font-size:13px;padding:10px;border:0;border-top:1px solid var(--line);text-align:left}
+#ygList tr:nth-child(even) td{background:var(--bg)}
+#ygList .yg-note{background:var(--saffron-soft);border:1px solid #efd08f;border-left:4px solid var(--saffron);border-radius:8px;padding:14px;margin:16px 0}
+#ygList .yg-note h3{color:#8a5a00!important}
+#ygList .yg-note p:last-child{margin:0!important}
+#ygList .yg-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+#ygList .yg-chips span{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:13px;color:var(--ink)}
+#ygList .yg-checks{margin:8px 0 14px;padding-left:0;list-style:none}
+#ygList .yg-checks li{position:relative;padding:8px 10px 8px 34px;margin:6px 0;background:var(--bg);border-radius:8px;font-size:14px}
+#ygList .yg-checks li::before{content:"\2713";position:absolute;left:10px;top:8px;color:var(--teal);font-weight:700}
+
+/* FAQ */
+#ygList details{border:1px solid var(--line);border-radius:8px;margin:8px 0;background:#fff;overflow:hidden}
+#ygList summary{cursor:pointer;padding:12px 14px;font-size:14px;font-weight:700;color:var(--ink);background:var(--bg);list-style:none}
+#ygList summary::-webkit-details-marker{display:none}
+#ygList summary::after{content:"+";float:right;font-size:18px;color:var(--teal)}
+#ygList details[open] summary{background:var(--teal);color:#fff}
+#ygList details[open] summary::after{content:"\2212";color:#fff}
+#ygList details p{padding:12px 14px!important;margin:0!important;font-size:14px!important}
+
+/* DISCLAIMER */
+#ygList .yg-disc{background:#fdf3f2;border:1px solid #ecc3be;border-radius:10px;padding:16px;margin:16px 0 0}
+#ygList .yg-disc h2{color:#a1342a!important;font-size:18px!important;margin:0 0 8px!important}
+#ygList .yg-disc p{font-size:13px!important}
+#ygList .yg-disc p:last-child{margin:0!important}
+
+#ygList a:focus-visible,#ygList button:focus-visible,#ygList summary:focus-visible,#ygList input:focus-visible,#ygList select:focus-visible{outline:2px solid var(--saffron)!important;outline-offset:2px}
+
+@media(max-width:900px){
+ #ygList .yg-row{grid-template-columns:52px minmax(0,1fr);gap:8px 12px}
+ #ygList .yg-btn{grid-column:1 / 3}
+}
+@media(max-width:600px){
+ #ygList h1{font-size:23px!important}
+ #ygList h2{font-size:19px!important}
+ #ygList p{font-size:13px!important}
+ #ygList .yg-hero{padding:18px 14px}
+ #ygList .yg-fact{min-width:0;flex:1 1 40%}
+ #ygList .yg-row{padding:7px 9px}
+ #ygList .yg-content{padding:14px 11px}
+ #ygList .yg-tg{flex-wrap:wrap}
+ #ygList .yg-sort{flex:1 1 100%}
+ #ygList .yg-toolbar{position:static}
+}
+@media(prefers-reduced-motion:reduce){#ygList *{transition:none!important;animation:none!important}}

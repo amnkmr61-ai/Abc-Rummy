@@ -1,0 +1,129 @@
+/* ALL YONO APPS - COMPLETE APP CATALOGUE (scoped under #ayAppsPage) */
+#ayAppsPage, #ayAppsPage * { box-sizing: border-box; }
+#ayAppsPage {
+  --g: #15803d; --gd: #116a32; --soft: #f0f7f2; --bd: #cfe3d6; --line: #e3e9e5; --ink: #0f1f17; --body: #4b5b53;
+  --f: Roboto, "Segoe UI", Arial, sans-serif;
+  font-family: var(--f);
+  background: #fff;
+  color: var(--body);
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+}
+#ayAppsPage a { color: inherit; text-decoration: none; }
+#ayAppsPage a:focus-visible,
+#ayAppsPage button:focus-visible,
+#ayAppsPage input:focus-visible,
+#ayAppsPage summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 8px; }
+#ayAppsPage .wrap { max-width: 1180px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+#ayAppsPage .sec { padding-top: clamp(44px, 6vw, 72px); }
+#ayAppsPage h1, #ayAppsPage h2, #ayAppsPage h3, #ayAppsPage p { margin: 0; padding: 0; }
+#ayAppsPage h2 { font: 700 clamp(24px, 3.4vw, 34px)/1.2 var(--f); color: var(--ink); letter-spacing: -.01em; }
+#ayAppsPage .sub { margin-top: 8px; font-size: 15px; }
+#ayAppsPage .kw { color: var(--g); font-weight: 700; border-bottom: 2px solid var(--bd); }
+#ayAppsPage .kw:hover { border-color: var(--g); }
+
+/* ===== hero ===== */
+#ayAppsPage .hero { padding: clamp(32px, 6vw, 64px) 0 0; }
+#ayAppsPage .hero-card { padding: clamp(22px, 4vw, 44px); border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(180deg, var(--soft), #fff 70%); }
+#ayAppsPage .label { display: inline-block; padding: 5px 13px; border-radius: 999px; background: #fff; border: 1px solid var(--bd); color: var(--g); font-size: 12.5px; font-weight: 700; }
+#ayAppsPage h1 { margin-top: 16px; font: 900 clamp(30px, 5.2vw, 52px)/1.1 var(--f); letter-spacing: -.025em; color: var(--ink); max-width: 20ch; }
+#ayAppsPage h1 span { color: var(--g); }
+#ayAppsPage .hero p { margin-top: 16px; max-width: 78ch; font-size: 15.5px; line-height: 1.8; }
+#ayAppsPage .hero p strong { color: var(--ink); }
+#ayAppsPage .pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+#ayAppsPage .pills a { padding: 11px 20px; border-radius: 12px; border: 1.5px solid var(--ink); font-weight: 700; font-size: 14.5px; color: var(--ink); transition: background .15s, color .15s; }
+#ayAppsPage .pills a:hover { background: var(--ink); color: #fff; }
+#ayAppsPage .pills a.p { background: var(--g); border-color: var(--g); color: #fff; }
+#ayAppsPage .pills a.p:hover { background: var(--gd); border-color: var(--gd); }
+
+/* ===== catalogue ===== */
+#ayAppsPage .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 22px 0 16px; }
+#ayAppsPage .search { position: relative; flex: 1 1 280px; }
+#ayAppsPage .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; fill: none; stroke: var(--g); stroke-width: 2; pointer-events: none; }
+#ayAppsPage .search input { width: 100%; height: 48px; padding: 0 14px 0 42px; border: 1.5px solid var(--line); border-radius: 12px; font: 16px var(--f); color: var(--ink); background: #fff; }
+#ayAppsPage .search input:focus { border-color: var(--g); outline: none; }
+#ayAppsPage .count { font-size: 13.5px; font-weight: 700; color: var(--g); background: var(--soft); border: 1px solid var(--bd); padding: 7px 14px; border-radius: 999px; white-space: nowrap; }
+#ayAppsPage .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 14px 0; }
+#ayAppsPage .card { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 6px 14px; align-items: start; padding: 20px 16px 16px; border: 1px solid var(--line); border-radius: 16px; background: #fff; transition: border-color .15s, box-shadow .15s; }
+#ayAppsPage .card:hover { border-color: var(--g); box-shadow: 0 16px 28px -22px rgba(21, 128, 61, .6); }
+#ayAppsPage .rk { position: absolute; top: 0; left: 0; padding: 3px 10px; border-radius: 15px 0 10px 0; background: var(--g); color: #fff; font-size: 11px; font-weight: 700; }
+#ayAppsPage .card img, #ayAppsPage .card .ic-ph { width: 56px; height: 56px; border-radius: 14px; object-fit: cover; border: 1px solid var(--bd); background: var(--soft); display: grid; place-items: center; font: 700 20px var(--f); color: var(--g); }
+#ayAppsPage .card h3 { font: 700 16.5px/1.3 var(--f); color: var(--ink); }
+#ayAppsPage .card h3 a:hover { color: var(--g); }
+#ayAppsPage .card .t { margin-top: 3px; font-size: 12.5px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+#ayAppsPage .card .v { grid-column: 1/-1; margin-top: 8px; display: flex; align-items: center; justify-content: center; height: 40px; border-radius: 10px; background: var(--g); color: #fff; font-weight: 700; font-size: 13.5px; transition: background .15s; }
+#ayAppsPage .card .v:hover { background: var(--gd); }
+#ayAppsPage .empty { padding: 22px; text-align: center; border: 1px dashed var(--bd); border-radius: 14px; }
+#ayAppsPage .pages { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 22px 0 0; }
+#ayAppsPage .pages button { min-width: 40px; height: 40px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font: 700 13.5px var(--f); cursor: pointer; }
+#ayAppsPage .pages button:hover { border-color: var(--g); }
+#ayAppsPage .pages button.on { background: var(--g); border-color: var(--g); color: #fff; }
+#ayAppsPage .pages button:disabled { opacity: .4; cursor: default; }
+
+/* telegram band */
+#ayAppsPage .tg { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin: 18px 0; padding: 20px 24px; border-radius: 18px; background: var(--ink); color: #fff; }
+#ayAppsPage .tg b { display: block; font: 700 19px var(--f); }
+#ayAppsPage .tg span { display: block; margin-top: 2px; font-size: 14px; color: #b3cfbc; }
+#ayAppsPage .tg a { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 24px; border-radius: 12px; background: var(--g); color: #fff; font-weight: 700; font-size: 14.5px; transition: background .15s; }
+#ayAppsPage .tg a:hover { background: #1c9a4b; }
+#ayAppsPage .tg svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ===== game list ===== */
+#ayAppsPage .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 14px; }
+#ayAppsPage .chips button { padding: 9px 17px; border: 1.5px solid var(--line); border-radius: 999px; background: #fff; color: var(--body); font: 700 13.5px var(--f); cursor: pointer; transition: all .15s; }
+#ayAppsPage .chips button:hover { border-color: var(--g); }
+#ayAppsPage .chips button[aria-pressed=true] { background: var(--g); border-color: var(--g); color: #fff; }
+#ayAppsPage .list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+#ayAppsPage .row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: #fff; transition: border-color .15s; }
+#ayAppsPage .row:hover { border-color: var(--g); }
+#ayAppsPage .row .ic { width: 58px; height: 58px; border-radius: 14px; object-fit: cover; border: 1px solid var(--bd); background: var(--soft); display: grid; place-items: center; font: 700 22px var(--f); color: var(--g); }
+#ayAppsPage .row h3 { font: 700 17px var(--f); color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+#ayAppsPage .row h3 em { font: 700 11px var(--f); font-style: normal; padding: 2px 9px; border-radius: 999px; background: var(--soft); border: 1px solid var(--bd); color: var(--g); }
+#ayAppsPage .row .m { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-size: 13px; }
+#ayAppsPage .row .m b { color: var(--ink); }
+#ayAppsPage .row .m .bn b { color: var(--g); }
+#ayAppsPage .dl { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 42px; padding: 0 18px; border-radius: 11px; background: var(--g); color: #fff; font-weight: 700; font-size: 14px; transition: background .15s; }
+#ayAppsPage .dl:hover { background: var(--gd); }
+#ayAppsPage .dl svg { width: 15px; height: 15px; fill: none; stroke: #fff; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+#ayAppsPage .more { display: block; margin: 20px auto 0; height: 46px; padding: 0 28px; border: 1.5px solid var(--ink); border-radius: 12px; background: #fff; color: var(--ink); font: 700 14.5px var(--f); cursor: pointer; }
+#ayAppsPage .more:hover { background: var(--ink); color: #fff; }
+
+/* ===== content ===== */
+#ayAppsPage .content h2 { margin: 36px 0 12px; padding-left: 14px; border-left: 4px solid var(--g); font-size: clamp(21px, 2.8vw, 27px); }
+#ayAppsPage .content h2:first-child { margin-top: 0; }
+#ayAppsPage .content p { margin-bottom: 14px; max-width: 86ch; font-size: 15.5px; line-height: 1.8; }
+#ayAppsPage .content p a { color: var(--g); font-weight: 700; }
+#ayAppsPage .content strong { color: var(--ink); }
+#ayAppsPage .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
+#ayAppsPage .stats div { padding: 18px 10px; text-align: center; border-radius: 14px; background: var(--soft); border: 1px solid var(--bd); }
+#ayAppsPage .stats b { display: block; font: 800 24px var(--f); color: var(--g); }
+#ayAppsPage .stats span { display: block; font-size: 13px; }
+#ayAppsPage details { margin: 10px 0; border: 1px solid var(--line); border-radius: 14px; background: #fff; overflow: hidden; }
+#ayAppsPage details[open] { border-color: var(--g); }
+#ayAppsPage summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 18px; font: 700 15.5px var(--f); color: var(--ink); }
+#ayAppsPage summary::-webkit-details-marker { display: none; }
+#ayAppsPage summary::after { content: "+"; display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 8px; background: var(--soft); color: var(--g); font-size: 19px; }
+#ayAppsPage details[open] summary::after { content: "–"; }
+#ayAppsPage details p { padding: 0 18px 16px; margin: 0; font-size: 14.5px; }
+#ayAppsPage .notice { margin: 36px 0 0; padding: 16px 18px; border-radius: 14px; background: var(--soft); border: 1px solid var(--bd); font-size: 13.5px; line-height: 1.75; }
+#ayAppsPage .notice strong { color: var(--ink); }
+#ayAppsPage .foot { padding: 26px 0 36px; text-align: center; font-size: 13px; }
+
+@media (max-width: 1020px) {
+  #ayAppsPage .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #ayAppsPage .list { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  #ayAppsPage .grid { grid-template-columns: 1fr; }
+  #ayAppsPage .pills a { flex: 1 1 calc(50% - 10px); text-align: center; padding: 11px 8px; font-size: 13.5px; }
+  #ayAppsPage .row { grid-template-columns: auto minmax(0, 1fr); gap: 12px; padding: 14px; }
+  #ayAppsPage .row .ic { width: 52px; height: 52px; }
+  #ayAppsPage .dl { grid-column: 1/-1; width: 100%; }
+  #ayAppsPage .stats { gap: 8px; }
+  #ayAppsPage .stats b { font-size: 18px; }
+  #ayAppsPage .stats span { font-size: 11.5px; }
+  #ayAppsPage .tg { padding: 18px; }
+  #ayAppsPage .tg a { width: 100%; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { #ayAppsPage * { transition: none !important; } }

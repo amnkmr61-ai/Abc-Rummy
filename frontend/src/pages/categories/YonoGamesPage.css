@@ -1,0 +1,81 @@
+/* YONO GAMES CATEGORY - APP-STORE ICON GRID */
+#yxPage,#yxPage *{box-sizing:border-box}
+#yxPage{--plum:#2a1a4a;--plum2:#43296f;--coral:#ff5a6e;--coral-d:#e0394d;--mist:#f4f1fa;--line:#ddd5ee;--muted:#6b6384;
+ max-width:1200px;margin:0 auto;font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif;color:#2f2848;line-height:1.7}
+#yxPage a{text-decoration:none}
+#yxPage h1,#yxPage h2,#yxPage h3{background:none;border:0;padding:0;box-shadow:none;text-align:left;color:var(--plum);line-height:1.3;font-weight:700}
+#yxPage h1{font-size:28px;margin:0 0 10px}
+#yxPage h2{font-size:21px;margin:0 0 8px}
+#yxPage h3{font-size:16px;margin:0 0 6px}
+#yxPage p{font-size:14px;margin:0 0 11px}
+
+/* HERO */
+#yxPage .yx-hero{background:var(--plum);border-radius:18px;padding:26px 24px;color:#fff;margin:0 0 16px}
+#yxPage .yx-hero h1{color:#fff}
+#yxPage .yx-hero p{color:#d9cff0;max-width:720px}
+#yxPage .yx-hero a{color:#ffb3bd;font-weight:700}
+#yxPage .yx-search{display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:0 14px;margin:16px 0 0;max-width:560px}
+#yxPage .yx-search input{flex:1;min-width:0;height:46px;border:0;outline:0;background:transparent;font-size:15px;color:var(--plum);font-family:inherit}
+#yxPage .yx-search svg{width:20px;height:20px;stroke:var(--muted);fill:none;stroke-width:2;stroke-linecap:round;flex-shrink:0}
+#yxPage .yx-search:focus-within{box-shadow:0 0 0 3px var(--coral)}
+
+/* FILTER CHIPS */
+#yxPage .yx-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+#yxPage .yx-chips{display:flex;gap:8px;flex-wrap:wrap}
+#yxPage .yx-chip{border:1.5px solid var(--line);background:#fff;color:var(--plum);border-radius:999px;padding:6px 15px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit}
+#yxPage .yx-chip.on{background:var(--coral);border-color:var(--coral);color:#fff}
+#yxPage .yx-count{font-size:13px;color:var(--muted)}
+
+/* ICON TILES */
+#yxPage .yx-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+#yxPage .yx-tile{display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--mist);border:1.5px solid var(--line);border-radius:16px;padding:16px 10px 12px;min-width:0}
+#yxPage .yx-tile:hover{border-color:var(--coral);background:#fff}
+#yxPage .yx-logo{display:block;width:72px;height:72px;border-radius:18px;overflow:hidden;background:#e4dcf4;margin:0 0 9px}
+#yxPage .yx-logo img{display:block;width:72px;height:72px;object-fit:cover;border:0;margin:0;padding:0}
+#yxPage .yx-logo-fallback{display:grid;place-items:center;width:72px;height:72px;font-weight:700;font-size:24px;color:var(--plum)}
+#yxPage .yx-tile h3{font-size:15px;margin:0 0 1px;text-align:center;width:100%;overflow-wrap:anywhere}
+#yxPage .yx-tile h3 a{color:var(--plum)}
+#yxPage .yx-tile small{display:block;font-size:11px;color:var(--muted);margin:0 0 10px;line-height:1.4}
+#yxPage .yx-btn{display:block;width:100%;margin-top:auto;background:var(--coral);color:#fff!important;border-radius:9px;padding:8px 6px;font-size:12px;font-weight:700;border-bottom:3px solid var(--coral-d)}
+#yxPage .yx-btn:hover{background:var(--coral-d)}
+#yxPage .yx-empty{grid-column:1 / -1;text-align:center;padding:24px;border:1.5px dashed var(--line);border-radius:14px;color:var(--muted)}
+
+/* TELEGRAM */
+#yxPage .yx-tg{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(100deg,var(--plum2),var(--plum));border-radius:14px;padding:15px 18px;margin:18px 0;color:#fff}
+#yxPage .yx-tg strong{display:block;font-size:16px}
+#yxPage .yx-tg small{color:#cfc3ea;font-size:12px}
+#yxPage .yx-tg b{background:#fff;color:var(--plum);border-radius:9px;padding:9px 16px;font-size:13px;white-space:nowrap}
+
+/* INFO PANELS */
+#yxPage .yx-info{margin:20px 0 0}
+#yxPage .yx-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#yxPage .yx-panel{background:#fff;border:1.5px solid var(--line);border-top:5px solid var(--coral);border-radius:12px;padding:16px}
+#yxPage .yx-panel:nth-child(even){border-top-color:var(--plum2)}
+#yxPage .yx-panel a{color:var(--coral-d);font-weight:700}
+#yxPage .yx-panel p:last-child{margin:0}
+
+/* FAQ */
+#yxPage .yx-faq{margin:22px 0 0}
+#yxPage details{background:#fff;border:1.5px solid var(--line);border-radius:12px;margin:8px 0;overflow:hidden}
+#yxPage summary{cursor:pointer;list-style:none;padding:13px 16px;font-size:14px;font-weight:700;color:var(--plum);display:flex;justify-content:space-between;gap:10px}
+#yxPage summary::-webkit-details-marker{display:none}
+#yxPage summary::after{content:"+";color:var(--coral);font-size:20px;line-height:1}
+#yxPage details[open] summary{background:var(--mist)}
+#yxPage details[open] summary::after{content:"\2212"}
+#yxPage details p{padding:12px 16px;margin:0}
+
+#yxPage .yx-note{background:#fff0f2;border:1.5px solid #ffc4cb;border-radius:12px;padding:13px 16px;margin:18px 0 0;font-size:13px;color:#8a2a38}
+
+#yxPage a:focus-visible,#yxPage button:focus-visible,#yxPage summary:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+
+@media(max-width:1000px){#yxPage .yx-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){
+ #yxPage h1{font-size:22px}#yxPage h2{font-size:18px}#yxPage p{font-size:13px}
+ #yxPage .yx-hero{padding:18px 14px;border-radius:14px}
+ #yxPage .yx-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #yxPage .yx-tile{padding:12px 8px 10px;border-radius:13px}
+ #yxPage .yx-logo,#yxPage .yx-logo img,#yxPage .yx-logo-fallback{width:62px;height:62px}
+ #yxPage .yx-panels{grid-template-columns:1fr}
+ #yxPage .yx-tg{flex-wrap:wrap;padding:12px}
+}
+@media(prefers-reduced-motion:reduce){#yxPage *{transition:none!important;animation:none!important}}

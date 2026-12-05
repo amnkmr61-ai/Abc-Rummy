@@ -11,6 +11,10 @@ import Admin from "./pages/Admin";
 import AppDetail from "./pages/AppDetail";
 import CategoryPage from "./pages/CategoryPage";
 import NewApps from "./pages/NewApps";
+import AllYonoGamesPage from "./pages/categories/AllYonoGamesPage";
+import YonoGamesPage from "./pages/categories/YonoGamesPage";
+import AllYonoAppsPage from "./pages/categories/AllYonoAppsPage";
+import NewYonoGamesPage from "./pages/categories/NewYonoGamesPage";
 import NotFound from "./pages/NotFound";
 import { StickyDownload } from "./components/StickyDownload";
 
@@ -41,6 +45,24 @@ class ErrorBoundary extends Component {
   }
 }
 
+const WIDE_CATEGORY_PATHS = new Set([
+  "/all-yono-games",
+  "/yono-games",
+  "/apps",
+  "/new-yono-games",
+]);
+
+const AppShell = ({ children }) => {
+  const { pathname } = useLocation();
+  const normPath = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
+  const isWide = WIDE_CATEGORY_PATHS.has(normPath);
+  return (
+    <div className={`mx-auto ${isWide ? "max-w-[1220px]" : "max-w-[560px]"} min-h-screen bg-white pb-24 shadow-[0_0_80px_rgba(56,189,248,.15)]`}>
+      {children}
+    </div>
+  );
+};
+
 function App() {
   useEffect(() => {
     if (window.matchMedia("(pointer: coarse)").matches) return undefined;
@@ -55,13 +77,17 @@ function App() {
     <div className="ambient grain min-h-screen">
       <BrowserRouter>
         <ScrollTop />
-        <div className="mx-auto max-w-[560px] min-h-screen bg-white pb-24 shadow-[0_0_80px_rgba(56,189,248,.15)]">
+        <AppShell>
           <Header />
           <ErrorBoundary>
             <Routes>
               <Route path="/" element={<Home />} />
               {Object.keys(PAGES).map((slug) => <Route key={slug} path={`/${slug}`} element={<InfoPage slug={slug} />} />)}
               <Route path="/new-apps" element={<NewApps />} />
+              <Route path="/all-yono-games" element={<AllYonoGamesPage />} />
+              <Route path="/yono-games" element={<YonoGamesPage />} />
+              <Route path="/apps" element={<AllYonoAppsPage />} />
+              <Route path="/new-yono-games" element={<NewYonoGamesPage />} />
               <Route path="/admin" element={<Admin />} />
               <Route path="/game/category/*" element={<CategoryPage />} />
               <Route path="/game/:slug" element={<AppDetail />} />
@@ -70,7 +96,7 @@ function App() {
           </ErrorBoundary>
           <Footer />
           <StickyDownload />
-        </div>
+        </AppShell>
         <Toaster position="top-center" />
       </BrowserRouter>
     </div>
