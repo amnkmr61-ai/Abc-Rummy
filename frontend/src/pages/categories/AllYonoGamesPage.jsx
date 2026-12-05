@@ -79,6 +79,7 @@ const playersNum = (s) => {
   return /K/i.test(s) ? n * 1000 : n;
 };
 const norm = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const isHttpUrl = (u) => typeof u === "string" && /^https?:\/\//i.test(u.trim());
 
 function AppRowLogo({ src, fallbackSrc, name }) {
   const [stage, setStage] = useState(0);
@@ -218,6 +219,7 @@ export default function AllYonoGamesPage() {
               const slugKey = a.link.replace(/^\/|\/$/g, "");
               const dbMatch = dbByNorm.get(norm(slugKey)) || dbByNorm.get(norm(a.name));
               const target = dbMatch ? `/game/${dbMatch.slug}/` : `/game/${slugKey}/`;
+              const directDownload = isHttpUrl(dbMatch?.download_url) ? dbMatch.download_url.trim() : null;
               return (
                 <li key={a.name + a.link} className="yg-row">
                   <Link className="yg-logo-link" to={target}>
@@ -232,7 +234,18 @@ export default function AllYonoGamesPage() {
                       <span className="yg-stat">Players<b>{a.players}</b></span>
                     </div>
                   </div>
-                  <Link className="yg-btn" to={target}>View {a.name} APK</Link>
+                  {directDownload ? (
+                    <a
+                      className="yg-btn"
+                      href={directDownload}
+                      target="_blank"
+                      rel="noopener noreferrer nofollow"
+                    >
+                      Download
+                    </a>
+                  ) : (
+                    <Link className="yg-btn" to={target}>Download</Link>
+                  )}
                 </li>
               );
             })
