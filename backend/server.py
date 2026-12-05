@@ -18,7 +18,7 @@ from bson import ObjectId
 from fastapi import FastAPI, APIRouter, HTTPException, Query, Request, Response, Depends
 from fastapi.responses import JSONResponse
 from motor.motor_asyncio import AsyncIOMotorClient
-from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, field_validator
+from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, field_validator, model_validator
 from pymongo import ReturnDocument, UpdateOne
 from pymongo.errors import DuplicateKeyError, OperationFailure, PyMongoError, ServerSelectionTimeoutError
 from starlette.middleware.cors import CORSMiddleware
@@ -279,9 +279,46 @@ class HomeSeoContent(BaseModel):
         return cleaned
 
 
+class StickyDownloadButtonContent(BaseModel):
+    enabled: bool = True
+    text: str = Field(default="DOWNLOAD NOW", min_length=1, max_length=60)
+    download_url: str = Field(default="", max_length=500)
+
+    @field_validator("text")
+    @classmethod
+    def clean_text(cls, v: str) -> str:
+        s = re.sub(r"<[^>]*>", "", v or "").strip()
+        if not s:
+            raise ValueError("Button text cannot be empty")
+        if len(s) > 60:
+            raise ValueError("Button text must be at most 60 characters")
+        return s
+
+    @field_validator("download_url")
+    @classmethod
+    def check_download_url(cls, v: str) -> str:
+        return _validate_http_url(v, allow_relative=False)
+
+    @model_validator(mode="after")
+    def require_url_when_enabled(self):
+        if self.enabled and not self.download_url:
+            raise ValueError("Download URL is required when the button is enabled")
+        return self
+
+
+ALLOWED_SITE_CONTENT_KEYS = ("home_seo", "sticky_download_button")
+
+
 class SiteContentIn(BaseModel):
-    content_key: Literal["home_seo"] = "home_seo"
-    content: HomeSeoContent
+    content_key: Literal["home_seo", "sticky_download_button"]
+    content: Dict[str, Any]
+
+    @model_validator(mode="after")
+    def validate_content_payload(self):
+        model_cls = HomeSeoContent if self.content_key == "home_seo" else StickyDownloadButtonContent
+        validated = model_cls.model_validate(self.content)
+        self.content = validated.model_dump()
+        return self
 
 
 class SiteContentDoc(BaseDocument):
@@ -662,7 +699,7 @@ async def get_public_seo_by_path(route: str):
 
 @api.get("/site-content/{content_key}")
 async def get_public_site_content(content_key: str):
-    if content_key not in ("home_seo",):
+    if content_key not in ALLOWED_SITE_CONTENT_KEYS:
         raise HTTPException(404, "Not found")
     doc = await db.site_content.find_one({"content_key": content_key})
     if not doc:
@@ -679,7 +716,7 @@ async def get_admin_site_content(_: dict = Depends(get_current_user)):
 @api.put("/admin/site-content")
 async def upsert_admin_site_content(body: SiteContentIn, _: dict = Depends(get_current_user)):
     now = datetime.now(timezone.utc).isoformat()
-    payload = body.content.model_dump()
+    payload = body.content
     await db.site_content.update_one(
         {"content_key": body.content_key},
         {"$set": {"content_key": body.content_key, "content": payload, "updated_at": now}},
@@ -691,7 +728,7 @@ async def upsert_admin_site_content(body: SiteContentIn, _: dict = Depends(get_c
 
 @api.delete("/admin/site-content/{content_key}")
 async def reset_admin_site_content(content_key: str, _: dict = Depends(get_current_user)):
-    if content_key not in ("home_seo",):
+    if content_key not in ALLOWED_SITE_CONTENT_KEYS:
         raise HTTPException(404, "Not found")
     await db.site_content.delete_one({"content_key": content_key})
     return {"ok": True}
