@@ -281,14 +281,19 @@ export const ManageGameSeo = () => {
   const [page, setPage] = useState(1);
   const [editing, setEditing] = useState(null);
   const [bulkStatus, setBulkStatus] = useState("");
+  const [error, setError] = useState("");
 
   const loadRows = useCallback(async () => {
     setLoading(true);
+    setError("");
     try {
       const { data } = await http.get("/admin/game-seo");
-      setRows(Array.isArray(data) ? data : []);
+      if (!Array.isArray(data)) throw new Error("Unexpected response from Game SEO API");
+      setRows(data);
     } catch (ex) {
-      toast.error(formatErr(ex.response?.data?.detail) || "Failed to load Game SEO");
+      const msg = formatErr(ex.response?.data?.detail) || ex.message || "Failed to load Game SEO";
+      setError(msg);
+      toast.error(msg);
     } finally {
       setLoading(false);
     }
@@ -403,6 +408,15 @@ export const ManageGameSeo = () => {
           <option value="incomplete">Incomplete ({missingRows.length})</option>
         </select>
       </div>
+
+      {error && (
+        <div className="rounded-lg border border-red-200 bg-red-50 p-3 flex items-center justify-between gap-2" data-testid="game-seo-error">
+          <p className="text-xs font-semibold text-red-700">{error}</p>
+          <button type="button" onClick={loadRows} className="rounded bg-red-600 px-2.5 py-1 text-xs font-bold text-white">
+            Retry
+          </button>
+        </div>
+      )}
 
       {loading ? (
         <p className="p-4 text-sm text-slate-500">Loading games SEO...</p>

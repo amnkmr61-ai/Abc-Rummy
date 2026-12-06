@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { LogOut, Plus, Pencil, Trash2, ArrowUpDown, Globe, FileText, LayoutGrid, Download, Search } from "lucide-react";
-import { http, formatErr } from "../lib/site";
+import { http, formatErr, setAdminToken, clearAdminToken } from "../lib/site";
 import { Seo } from "../components/Seo";
 import { AppForm } from "./AppForm";
 import { AppIcon } from "../components/AppIcon";
@@ -19,7 +19,11 @@ const Login = ({ onDone }) => {
   const [busy, setBusy] = useState(false);
   const submit = async (e) => {
     e.preventDefault(); setBusy(true); setErr("");
-    try { const { data } = await http.post("/auth/login", { email, password }); onDone(data); }
+    try {
+      const { data } = await http.post("/auth/login", { email, password });
+      if (data?.access_token) setAdminToken(data.access_token);
+      onDone(data);
+    }
     catch (ex) { setErr(formatErr(ex.response?.data?.detail) || ex.message); }
     finally { setBusy(false); }
   };
@@ -50,7 +54,15 @@ export default function Admin() {
   const [tab, setTab] = useState("apps");
 
   const load = () => { invalidateApps(); return http.get("/apps").then((r) => setApps(Array.isArray(r.data) ? r.data : [])).catch(() => setApps([])); };
-  useEffect(() => { http.get("/auth/me").then((r) => setUser(r.data)).catch(() => setUser(false)); }, []);
+  useEffect(() => {
+    http.get("/auth/me").then((r) => setUser(r.data)).catch(() => setUser(false));
+    const onExpired = () => {
+      toast.error("Session expired. Please login again.");
+      setUser(false);
+    };
+    window.addEventListener("abc:auth-expired", onExpired);
+    return () => window.removeEventListener("abc:auth-expired", onExpired);
+  }, []);
   useEffect(() => { if (user) load(); }, [user]);
 
   const save = async (form) => {
@@ -63,7 +75,7 @@ export default function Admin() {
     if (!window.confirm(`Delete ${a.name}?`)) return;
     await http.delete(`/apps/${a.id}`); toast.success("Deleted"); load();
   };
-  const logout = async () => { await http.post("/auth/logout"); setUser(false); };
+  const logout = async () => { clearAdminToken(); await http.post("/auth/logout").catch(() => {}); setUser(false); };
 
   const title = tab === "apps" ? "Manage Apps" : tab === "order" ? "Manage App Order" : tab === "seo" ? "SEO Management" : tab === "game_seo" ? "Game SEO Manager" : tab === "home_content" ? "Homepage SEO Content" : "Sticky Download Button";
 

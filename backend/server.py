@@ -358,12 +358,13 @@ def _cookie_flags(request: Request) -> dict:
     return {"httponly": True, "secure": False, "samesite": "lax", "path": "/"}
 
 
-def set_auth_cookies(request: Request, response: Response, user_id: str, email: str):
+def set_auth_cookies(request: Request, response: Response, user_id: str, email: str) -> str:
     flags = _cookie_flags(request)
-    response.set_cookie("access_token", make_token(user_id, email, "access", timedelta(hours=12)),
-                        max_age=43200, **flags)
+    access_token = make_token(user_id, email, "access", timedelta(hours=12))
+    response.set_cookie("access_token", access_token, max_age=43200, **flags)
     response.set_cookie("refresh_token", make_token(user_id, email, "refresh", timedelta(days=7)),
                         max_age=604800, **flags)
+    return access_token
 
 
 async def get_current_user(request: Request) -> dict:
@@ -443,8 +444,15 @@ async def login(body: LoginIn, request: Request, response: Response):
         await db.login_attempts.update_one({"identifier": ident}, {"$inc": {"count": 1}, "$set": {"last": now.isoformat()}}, upsert=True)
         raise HTTPException(401, "Invalid email or password")
     await db.login_attempts.delete_one({"identifier": ident})
-    set_auth_cookies(request, response, str(user["_id"]), email)
-    return {"id": str(user["_id"]), "email": email, "name": user.get("name"), "role": user["role"]}
+    access_token = set_auth_cookies(request, response, str(user["_id"]), email)
+    return {
+        "id": str(user["_id"]),
+        "email": email,
+        "name": user.get("name"),
+        "role": user["role"],
+        "access_token": access_token,
+        "token_type": "bearer",
+    }
 
 
 @api.post("/auth/logout")
@@ -477,8 +485,8 @@ async def refresh(request: Request, response: Response):
     user = await db.users.find_one({"_id": ObjectId(sub)})
     if not user:
         raise HTTPException(401, "User not found")
-    set_auth_cookies(request, response, str(user["_id"]), user["email"])
-    return {"ok": True}
+    access_token = set_auth_cookies(request, response, str(user["_id"]), user["email"])
+    return {"ok": True, "access_token": access_token, "token_type": "bearer"}
 
 
 @api.get("/apps")
