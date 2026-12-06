@@ -16,9 +16,17 @@ export const normalizeSeoRoute = (raw = "/") => {
 };
 
 const seoCache = new Map();
+const gameSeoCache = new Map();
+const GAME_SEO_TTL_MS = 60 * 1000;
+
 export const invalidateSeoCache = (route) => {
   if (route) seoCache.delete(normalizeSeoRoute(route));
   else seoCache.clear();
+};
+
+export const invalidateGameSeoCache = (slug) => {
+  if (slug) gameSeoCache.delete(String(slug).trim());
+  else gameSeoCache.clear();
 };
 
 const setMeta = (sel, attr, val, createTag) => {
@@ -35,7 +43,7 @@ const removeCustomJsonLd = () => {
   document.querySelectorAll('script[type="application/ld+json"][data-seo-custom="1"]').forEach((el) => el.remove());
 };
 
-export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, type = "website", robots }) => {
+export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, type = "website", robots, gameSlug, onGameSeoLoaded }) => {
   useEffect(() => {
     let active = true;
     const normPath = normalizeSeoRoute(path);
@@ -43,7 +51,8 @@ export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, 
 
     const applyMeta = (custom) => {
       if (!active) return;
-      const defaultUrl = `https://abcrummygames.com${path}`;
+      const origin = typeof window !== "undefined" && window.location?.origin ? window.location.origin : "https://abc-rummy-yz7s.vercel.app";
+      const defaultUrl = `${origin}${path}`;
       const finalTitle = custom?.seo_title || title;
       const finalDesc = custom?.meta_description || description;
       const finalKeywords = custom?.meta_keywords || keywords;
@@ -91,6 +100,33 @@ export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, 
       return () => { active = false; removeCustomJsonLd(); };
     }
 
+    if (gameSlug) {
+      const slugKey = String(gameSlug).trim();
+      const cachedEntry = gameSeoCache.get(slugKey);
+      if (cachedEntry && Date.now() - cachedEntry.ts < GAME_SEO_TTL_MS) {
+        if (cachedEntry.record) applyMeta(cachedEntry.record);
+        if (onGameSeoLoaded) onGameSeoLoaded(cachedEntry.record);
+        return () => { active = false; removeCustomJsonLd(); };
+      }
+
+      http.get(`/game-seo/${encodeURIComponent(slugKey)}`)
+        .then((res) => {
+          if (!active) return;
+          const record = res.data?.found ? res.data.seo : null;
+          gameSeoCache.set(slugKey, { ts: Date.now(), record });
+          if (record) applyMeta(record);
+          if (onGameSeoLoaded) onGameSeoLoaded(record);
+        })
+        .catch(() => {
+          if (active && onGameSeoLoaded) onGameSeoLoaded(null);
+        });
+
+      return () => {
+        active = false;
+        removeCustomJsonLd();
+      };
+    }
+
     if (seoCache.has(normPath)) {
       const cached = seoCache.get(normPath);
       if (cached) applyMeta(cached);
@@ -110,6 +146,6 @@ export const Seo = ({ title, description, path = "/", keywords = SITE_KEYWORDS, 
       active = false;
       removeCustomJsonLd();
     };
-  }, [title, description, path, keywords, type, robots]);
+  }, [title, description, path, keywords, type, robots, gameSlug, onGameSeoLoaded]);
   return null;
 };

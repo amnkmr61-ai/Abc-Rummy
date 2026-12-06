@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ChevronDown, House } from "lucide-react";
 import { http } from "../lib/site";
@@ -31,9 +31,14 @@ export default function AppDetail() {
   const [app, setApp] = useState(() => cachedApp(slug));
   const [all, setAll] = useState(() => cachedApps() || []);
   const [missing, setMissing] = useState(false);
+  const [schemaEnabled, setSchemaEnabled] = useState(true);
+  const handleGameSeoLoaded = useCallback((record) => {
+    setSchemaEnabled(record ? record.schema_enabled !== false : true);
+  }, []);
 
   useEffect(() => {
     setMissing(false);
+    setSchemaEnabled(true);
     const hit = cachedApp(slug);
     setApp(hit);
     if (!hit) http.get(`/apps/${slug}`).then((r) => setApp(r.data)).catch(() => setMissing(true));
@@ -59,8 +64,16 @@ export default function AppDetail() {
   const seo = appSeo(app);
   return (
     <main className="bg-white pb-2" data-testid="app-detail-page">
-      <Seo title={seo.title} description={seo.desc} keywords={seo.tags} path={`/game/${slug}/`} type="article" />
-      {schemas && <JsonLd data={schemas} />}
+      <Seo
+        title={seo.title}
+        description={seo.desc}
+        keywords={seo.tags}
+        path={`/game/${slug}/`}
+        type="article"
+        gameSlug={slug}
+        onGameSeoLoaded={handleGameSeoLoaded}
+      />
+      {schemas && schemaEnabled && <JsonLd data={schemas} />}
       <AppHero app={app} />
       <Band testid="related-apps-heading"><ChevronDown className="rounded-full bg-white text-[#00809a]" size={22} /> Other Related Apps <ChevronDown className="rounded-full bg-white text-[#00809a]" size={22} /></Band>
       <Related apps={related} prefix="related-top" />

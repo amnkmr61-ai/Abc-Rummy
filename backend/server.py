@@ -16,13 +16,21 @@ import bcrypt
 import jwt
 from bson import ObjectId
 from fastapi import FastAPI, APIRouter, HTTPException, Query, Request, Response, Depends
-from fastapi.responses import JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from motor.motor_asyncio import AsyncIOMotorClient
 from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, field_validator, model_validator
 from pymongo import ReturnDocument, UpdateOne
 from pymongo.errors import DuplicateKeyError, OperationFailure, PyMongoError, ServerSelectionTimeoutError
 from starlette.middleware.cors import CORSMiddleware
 from db_config import build_mongo_uri, get_required_env
+from game_seo import (
+    GameSeoIn,
+    build_game_crawler_html,
+    build_game_sitemap_xml,
+    compute_seo_warnings,
+    generate_game_seo_payload,
+    public_game_seo_view,
+)
 from seed_data import seed_docs
 
 client = AsyncIOMotorClient(
@@ -493,7 +501,22 @@ async def create_app(body: AppIn, _: dict = Depends(get_current_user)):
     doc = AppDoc(**body.model_dump())
     res = await db.apps.insert_one(doc.to_mongo())
     doc.id = str(res.inserted_id)
-    return doc.public()
+    now = datetime.now(timezone.utc).isoformat()
+    app_dict = doc.public()
+    seo_payload = generate_game_seo_payload(app_dict)
+    await db.game_seo.update_one(
+        {"game_id": doc.id},
+        {"$setOnInsert": {
+            "game_id": doc.id,
+            "game_slug": doc.slug,
+            "game_name": doc.name,
+            **seo_payload,
+            "is_manual": False,
+            "updated_at": now,
+        }},
+        upsert=True,
+    )
+    return app_dict
 
 
 @api.put("/apps/{app_id}")
@@ -504,7 +527,12 @@ async def update_app(app_id: str, body: AppIn, _: dict = Depends(get_current_use
     res = await db.apps.update_one({"_id": ObjectId(app_id)}, {"$set": body.model_dump()})
     if res.matched_count == 0:
         raise HTTPException(404, "Not found")
-    return AppDoc.from_mongo(await db.apps.find_one({"_id": ObjectId(app_id)})).public()
+    updated_doc = AppDoc.from_mongo(await db.apps.find_one({"_id": ObjectId(app_id)})).public()
+    await db.game_seo.update_one(
+        {"game_id": app_id},
+        {"$set": {"game_slug": updated_doc["slug"], "game_name": updated_doc["name"]}},
+    )
+    return updated_doc
 
 
 @api.delete("/apps/{app_id}")
@@ -514,6 +542,7 @@ async def delete_app(app_id: str, _: dict = Depends(get_current_user)):
     res = await db.apps.delete_one({"_id": ObjectId(app_id)})
     if res.deleted_count == 0:
         raise HTTPException(404, "Not found")
+    await db.game_seo.delete_one({"game_id": app_id})
     return {"ok": True}
 
 
@@ -695,6 +724,207 @@ async def get_public_seo_by_path(route: str):
     return await _find_public_seo(route)
 
 
+# --- Admin & Public: Individual Game SEO ---
+
+class BulkGameSeoIn(BaseModel):
+    game_slugs: List[str] = Field(default_factory=list, max_length=200)
+    overwrite: bool = False
+
+
+async def _find_app_by_slug(game_slug: str) -> Dict[str, Any]:
+    slug = game_slug.strip().strip("/")
+    doc = await db.apps.find_one({"slug": slug})
+    if not doc:
+        raise HTTPException(404, "Game not found")
+    return AppDoc.from_mongo(doc).public()
+
+
+def _serialize_game_seo(doc: Optional[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+    if not doc:
+        return None
+    out = {k: v for k, v in doc.items() if k != "_id"}
+    return out
+
+
+@api.get("/admin/game-seo")
+async def list_admin_game_seo(
+    q: Optional[str] = Query(default=None),
+    status: str = Query(default="all"),
+    _: dict = Depends(get_current_user),
+):
+    apps = await db.apps.find().sort([("order", 1), ("created_at", -1)]).to_list(500)
+    seo_docs = await db.game_seo.find().to_list(500)
+    seo_by_id = {d.get("game_id"): _serialize_game_seo(d) for d in seo_docs if d.get("game_id")}
+    seo_by_slug = {d.get("game_slug"): _serialize_game_seo(d) for d in seo_docs if d.get("game_slug")}
+
+    title_counts: Dict[str, int] = {}
+    desc_counts: Dict[str, int] = {}
+    for d in seo_docs:
+        t = (d.get("seo_title") or "").strip().lower()
+        m = (d.get("meta_description") or "").strip().lower()
+        if t:
+            title_counts[t] = title_counts.get(t, 0) + 1
+        if m:
+            desc_counts[m] = desc_counts.get(m, 0) + 1
+
+    term = (q or "").strip().lower()
+    rows: List[Dict[str, Any]] = []
+    for raw in apps:
+        app_pub = AppDoc.from_mongo(raw).public()
+        seo = seo_by_id.get(app_pub["id"]) or seo_by_slug.get(app_pub["slug"])
+        if term and term not in app_pub["name"].lower() and term not in app_pub["slug"].lower():
+            continue
+        warnings = compute_seo_warnings(seo, app_pub)
+        if seo:
+            t_key = (seo.get("seo_title") or "").strip().lower()
+            m_key = (seo.get("meta_description") or "").strip().lower()
+            if t_key and title_counts.get(t_key, 0) > 1:
+                warnings.append("Duplicate SEO title across games.")
+            if m_key and desc_counts.get(m_key, 0) > 1:
+                warnings.append("Duplicate meta description across games.")
+        completed = bool(seo and seo.get("focus_keyword") and seo.get("seo_title") and seo.get("meta_description"))
+        if status == "completed" and not completed:
+            continue
+        if status == "incomplete" and completed:
+            continue
+        rows.append({
+            "game_id": app_pub["id"],
+            "game_slug": app_pub["slug"],
+            "game_name": app_pub["name"],
+            "icon_url": app_pub["icon_url"],
+            "description": app_pub["description"],
+            "bonus": app_pub["bonus"],
+            "min_withdraw": app_pub["min_withdraw"],
+            "size": app_pub["size"],
+            "completed": completed,
+            "warnings": warnings,
+            "seo": seo,
+        })
+    return rows
+
+
+@api.get("/admin/game-seo/{game_slug}")
+async def get_admin_game_seo(game_slug: str, _: dict = Depends(get_current_user)):
+    app_pub = await _find_app_by_slug(game_slug)
+    doc = await db.game_seo.find_one({"$or": [{"game_id": app_pub["id"]}, {"game_slug": app_pub["slug"]}]})
+    seo = _serialize_game_seo(doc)
+    return {
+        "game": app_pub,
+        "seo": seo,
+        "warnings": compute_seo_warnings(seo, app_pub),
+    }
+
+
+@api.put("/admin/game-seo/{game_slug}")
+async def upsert_admin_game_seo(game_slug: str, body: GameSeoIn, _: dict = Depends(get_current_user)):
+    app_pub = await _find_app_by_slug(game_slug)
+    now = datetime.now(timezone.utc).isoformat()
+    payload = {
+        "game_id": app_pub["id"],
+        "game_slug": app_pub["slug"],
+        "game_name": app_pub["name"],
+        **body.model_dump(),
+        "is_manual": True,
+        "updated_at": now,
+    }
+    await db.game_seo.update_one(
+        {"game_id": app_pub["id"]},
+        {"$set": payload},
+        upsert=True,
+    )
+    saved = await db.game_seo.find_one({"game_id": app_pub["id"]})
+    seo = _serialize_game_seo(saved)
+    return {"seo": seo, "warnings": compute_seo_warnings(seo, app_pub)}
+
+
+async def _generate_and_store_game_seo(app_pub: Dict[str, Any], overwrite: bool) -> Dict[str, Any]:
+    existing = await db.game_seo.find_one({"$or": [{"game_id": app_pub["id"]}, {"game_slug": app_pub["slug"]}]})
+    if existing and not overwrite:
+        return {"status": "skipped", "seo": _serialize_game_seo(existing)}
+    now = datetime.now(timezone.utc).isoformat()
+    payload = {
+        "game_id": app_pub["id"],
+        "game_slug": app_pub["slug"],
+        "game_name": app_pub["name"],
+        **generate_game_seo_payload(app_pub),
+        "is_manual": False,
+        "updated_at": now,
+    }
+    await db.game_seo.update_one({"game_id": app_pub["id"]}, {"$set": payload}, upsert=True)
+    saved = await db.game_seo.find_one({"game_id": app_pub["id"]})
+    return {"status": "generated", "seo": _serialize_game_seo(saved)}
+
+
+@api.post("/admin/game-seo/{game_slug}/generate")
+async def generate_admin_game_seo(game_slug: str, _: dict = Depends(get_current_user)):
+    app_pub = await _find_app_by_slug(game_slug)
+    res = await _generate_and_store_game_seo(app_pub, overwrite=False)
+    if res["status"] == "skipped":
+        raise HTTPException(409, "SEO record already exists. Use regenerate to replace it.")
+    return {"seo": res["seo"], "warnings": compute_seo_warnings(res["seo"], app_pub)}
+
+
+@api.post("/admin/game-seo/{game_slug}/regenerate")
+async def regenerate_admin_game_seo(game_slug: str, _: dict = Depends(get_current_user)):
+    app_pub = await _find_app_by_slug(game_slug)
+    res = await _generate_and_store_game_seo(app_pub, overwrite=True)
+    return {"seo": res["seo"], "warnings": compute_seo_warnings(res["seo"], app_pub)}
+
+
+@api.post("/admin/game-seo/bulk-generate")
+async def bulk_generate_admin_game_seo(body: BulkGameSeoIn, _: dict = Depends(get_current_user)):
+    query: Dict[str, Any] = {}
+    if body.game_slugs:
+        query["slug"] = {"$in": [s.strip().strip("/") for s in body.game_slugs if s.strip()]}
+    apps = await db.apps.find(query).sort([("order", 1)]).to_list(500)
+    created = 0
+    skipped = 0
+    errors: List[Dict[str, str]] = []
+    for raw in apps:
+        app_pub = AppDoc.from_mongo(raw).public()
+        try:
+            res = await _generate_and_store_game_seo(app_pub, overwrite=body.overwrite)
+            if res["status"] == "generated":
+                created += 1
+            else:
+                skipped += 1
+        except Exception as exc:
+            errors.append({"slug": app_pub["slug"], "error": str(exc)})
+    return {"processed": len(apps), "generated": created, "skipped": skipped, "errors": errors}
+
+
+@api.get("/game-seo/{game_slug}")
+async def get_public_game_seo(game_slug: str):
+    slug = game_slug.strip().strip("/")
+    doc = await db.game_seo.find_one({"game_slug": slug})
+    if not doc:
+        return {"found": False, "seo": None}
+    return {"found": True, "seo": public_game_seo_view(doc)}
+
+
+@api.get("/game-sitemap.xml")
+async def get_dynamic_game_sitemap():
+    apps = await db.apps.find().sort([("order", 1), ("created_at", -1)]).to_list(500)
+    seo_docs = await db.game_seo.find().to_list(500)
+    seo_by_slug = {d.get("game_slug"): d for d in seo_docs if d.get("game_slug")}
+    xml = build_game_sitemap_xml([AppDoc.from_mongo(a).public() for a in apps], seo_by_slug)
+    return Response(content=xml, media_type="application/xml; charset=utf-8")
+
+
+@api.get("/render/game/{game_slug}", response_class=HTMLResponse)
+async def render_game_crawler_html(game_slug: str):
+    slug = game_slug.strip().strip("/")
+    raw = await db.apps.find_one({"slug": slug})
+    if not raw:
+        return HTMLResponse(
+            content="<!doctype html><html><head><title>404 - Not Found</title><meta name='robots' content='noindex, nofollow'></head><body><h1>Game Not Found</h1></body></html>",
+            status_code=404,
+        )
+    app_pub = AppDoc.from_mongo(raw).public()
+    seo_doc = await db.game_seo.find_one({"$or": [{"game_id": app_pub["id"]}, {"game_slug": slug}]})
+    return HTMLResponse(content=build_game_crawler_html(app_pub, seo_doc))
+
+
 # --- Admin & Public: Site / Homepage SEO Content ---
 
 @api.get("/site-content/{content_key}")
@@ -778,6 +1008,8 @@ async def startup():
     await db.apps.create_index("slug")
     await db.seo_pages.create_index("route", unique=True)
     await db.seo_pages.create_index("page_type")
+    await db.game_seo.create_index("game_id", unique=True)
+    await db.game_seo.create_index("game_slug", unique=True)
     await db.site_content.create_index("content_key", unique=True)
     get_required_env("JWT_SECRET")
     email = get_required_env("ADMIN_EMAIL").lower()

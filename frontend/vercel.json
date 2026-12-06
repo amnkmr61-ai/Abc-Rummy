@@ -1,6 +1,32 @@
 {
   "rewrites": [
     {
+      "source": "/game-sitemap.xml",
+      "destination": "https://abc-rummy-867i.onrender.com/api/game-sitemap.xml"
+    },
+    {
+      "source": "/game/:slug/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(Googlebot|Bingbot|facebookexternalhit|Twitterbot|WhatsApp|TelegramBot|Slackbot|LinkedInBot|Applebot|Discordbot|PerplexityBot|ClaudeBot|GPTBot).*"
+        }
+      ],
+      "destination": "https://abc-rummy-867i.onrender.com/api/render/game/:slug"
+    },
+    {
+      "source": "/game/:slug",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(Googlebot|Bingbot|facebookexternalhit|Twitterbot|WhatsApp|TelegramBot|Slackbot|LinkedInBot|Applebot|Discordbot|PerplexityBot|ClaudeBot|GPTBot).*"
+        }
+      ],
+      "destination": "https://abc-rummy-867i.onrender.com/api/render/game/:slug"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }

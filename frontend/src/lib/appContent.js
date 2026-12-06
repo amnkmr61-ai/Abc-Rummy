@@ -483,7 +483,7 @@ export const appSchemas = (a, url) => {
   const image = a.icon_url?.startsWith("/") ? `https://abcrummygames.com${a.icon_url}` : a.icon_url;
   return [
     { "@context": "https://schema.org", "@type": "SoftwareApplication", name: a.name, operatingSystem: "ANDROID", applicationCategory: "GameApplication",
-      offers: { "@type": "Offer", price: "0.00", priceCurrency: "INR" }, description: desc, url, image, fileSize: a.size },
+      description: desc, url, image, ...(a.size ? { fileSize: a.size } : {}) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://abcrummygames.com/" },
       { "@type": "ListItem", position: 2, name: a.name, item: url }] },

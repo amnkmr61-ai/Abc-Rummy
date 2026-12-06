@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
-import { LogOut, Plus, Pencil, Trash2, ArrowUpDown, Globe, FileText, LayoutGrid, Download } from "lucide-react";
+import { LogOut, Plus, Pencil, Trash2, ArrowUpDown, Globe, FileText, LayoutGrid, Download, Search } from "lucide-react";
 import { http, formatErr } from "../lib/site";
 import { Seo } from "../components/Seo";
 import { AppForm } from "./AppForm";
@@ -10,6 +10,7 @@ import { ManageAppOrder } from "../components/admin/ManageAppOrder";
 import { ManageSeo } from "../components/admin/ManageSeo";
 import { ManageHomeContent } from "../components/admin/ManageHomeContent";
 import { ManageStickyDownload } from "../components/admin/ManageStickyDownload";
+import { ManageGameSeo } from "../components/admin/ManageGameSeo";
 
 const Login = ({ onDone }) => {
   const [email, setEmail] = useState("");
@@ -37,6 +38,7 @@ const TABS = [
   { id: "apps", label: "Apps", icon: LayoutGrid },
   { id: "order", label: "App Order", icon: ArrowUpDown },
   { id: "seo", label: "SEO Pages", icon: Globe },
+  { id: "game_seo", label: "Game SEO", icon: Search },
   { id: "home_content", label: "Home SEO", icon: FileText },
   { id: "sticky_download", label: "Sticky Button", icon: Download },
 ];
@@ -63,7 +65,7 @@ export default function Admin() {
   };
   const logout = async () => { await http.post("/auth/logout"); setUser(false); };
 
-  const title = tab === "apps" ? "Manage Apps" : tab === "order" ? "Manage App Order" : tab === "seo" ? "SEO Management" : tab === "home_content" ? "Homepage SEO Content" : "Sticky Download Button";
+  const title = tab === "apps" ? "Manage Apps" : tab === "order" ? "Manage App Order" : tab === "seo" ? "SEO Management" : tab === "game_seo" ? "Game SEO Manager" : tab === "home_content" ? "Homepage SEO Content" : "Sticky Download Button";
 
   return (
     <main className="bg-white min-h-[70vh]" data-testid="admin-page">
@@ -77,7 +79,7 @@ export default function Admin() {
             <button onClick={logout} className="flex items-center gap-1 text-sm font-bold text-slate-600" data-testid="admin-logout-btn"><LogOut size={15} /> Logout</button>
           </div>
 
-          <div className="grid grid-cols-5 gap-1 rounded-lg bg-slate-100 p-1" role="tablist" data-testid="admin-tabs">
+          <div className="grid grid-cols-3 sm:grid-cols-6 gap-1 rounded-lg bg-slate-100 p-1" role="tablist" data-testid="admin-tabs">
             {TABS.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
@@ -119,6 +121,7 @@ export default function Admin() {
 
           {tab === "order" && <ManageAppOrder onSaved={(updated) => setApps(updated)} />}
           {tab === "seo" && <ManageSeo apps={apps} />}
+          {tab === "game_seo" && <ManageGameSeo />}
           {tab === "home_content" && <ManageHomeContent apps={apps} />}
           {tab === "sticky_download" && <ManageStickyDownload />}
         </div>
